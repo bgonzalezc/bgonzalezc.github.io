@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Benjamín González | Portafolio</title>
+<title>Benjamín González | Desarrollo de software, datos y automatización</title>
+<meta name="description" content="Portafolio de Benjamín González, estudiante de Ingeniería Civil Informática. Desarrollo de software, análisis de datos, automatización e infraestructura tecnológica.">
+<meta name="author" content="Benjamín González">
+<meta name="theme-color" content="#090909">
+<link rel="canonical" href="https://bgonzalezc.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Benjamín González | Portafolio profesional">
+<meta property="og:description" content="Proyectos, experiencia y formación en desarrollo de software, datos, automatización e infraestructura tecnológica.">
+<meta property="og:url" content="https://bgonzalezc.github.io/">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Benjamín González","url":"https://bgonzalezc.github.io/","jobTitle":"Estudiante de Ingeniería Civil Informática","affiliation":{"@type":"CollegeOrUniversity","name":"Universidad San Sebastián"},"sameAs":["https://github.com/bgonzalezc","https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800;900&family=Archivo:wght@400;600;800&family=Cormorant+Garamond:ital,wght@1,600;1,700&family=Pinyon+Script&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
-:root{--g:#fff;--k:#090909;--r:#d71920;--w:#fff;--cw:clamp(200px,24vw,280px);--ch:calc(var(--cw)*1.35);--R:calc(var(--cw)*1.25);
+:root{--g:#fff;--k:#090909;--r:#d71920;--w:#fff;--cw:clamp(200px,24vw,280px);--ch:calc(var(--cw)*1.35);--R:calc(var(--cw)*1.8);
 --d:"Unbounded","Arial Black",system-ui,sans-serif;--b:"Archivo",system-ui,sans-serif;box-sizing:border-box}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth}
@@ -109,6 +120,80 @@ opacity:.18;z-index:0}
 .ex{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:30px 0;border-top:3px solid var(--k)}
 .ex h3{margin:0;font:800 1.4rem var(--d)}
 .ex.nx{border:3px dashed #999;padding:30px;color:#666;margin-top:20px}
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:20px}
+.cert-grid .ex{grid-template-columns:1fr}
+.cert-grid .ex p{margin:8px 0 0}
+.cert-grid .ex.in-progress{border-top:3px dashed #999}
+
+/* LOGROS & OBJETIVOS */
+.goals{background:var(--w)}
+.goals-intro{max-width:48em;margin:-18px 0 28px;font:italic 600 1.35rem/1.4 "Cormorant Garamond","Times New Roman",serif}
+.goal-carousel{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:clamp(8px,2vw,18px)}
+.goal-arrow{width:48px;height:48px;border:2px solid var(--k);background:var(--w);color:var(--k);font-size:1.35rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.goal-arrow:hover:not(:disabled){background:var(--r);border-color:var(--r);color:var(--w)}
+.goal-arrow:disabled{opacity:.35;cursor:not-allowed}
+.goal-track{display:flex;align-items:end;gap:clamp(36px,7vw,96px);overflow-x:auto;padding:25px max(5%,24px) 34px;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.goal-track::-webkit-scrollbar{display:none}
+.goal-item{position:relative;flex:0 0 clamp(230px,25vw,300px);scroll-snap-align:center;text-align:center}
+.goal-daruma{position:relative;isolation:isolate;width:100%;padding:8px 6px 12px;border:0;background:transparent;color:var(--k);cursor:pointer}
+.goal-daruma::before{content:"";position:absolute;z-index:-1;left:2%;right:2%;top:0;bottom:0;border-radius:50%;background:radial-gradient(ellipse at center,#fff4d990 0,transparent 68%);opacity:0;transform:scale(.88);transition:opacity .24s,transform .28s}
+.daruma-art{position:relative;display:block;width:min(100%,245px);height:auto;margin:0 auto;overflow:visible;transform:translateY(0);filter:drop-shadow(0 10px 10px #24110f24);transition:transform .28s cubic-bezier(.23,1,.32,1),filter .28s}
+.daruma-art .body{fill:var(--daruma-lacquer);stroke:#4a1112;stroke-width:3}
+.daruma-art .body-texture{fill:var(--daruma-grain);opacity:.2}
+.daruma-art .face{fill:var(--daruma-ivory);stroke:#9b7438;stroke-width:2}
+.daruma-art .trim{fill:none;stroke:var(--daruma-gold);stroke-width:3}
+.daruma-art .fine-trim{fill:none;stroke:#e6c77e;stroke-width:1.5;opacity:.85}
+.daruma-art .brow{fill:none;stroke:#18120f;stroke-width:4;stroke-linecap:round}
+.daruma-art .eye-ring{fill:#f4ead9;stroke:url(#daruma-gold);stroke-width:2.5}
+.daruma-art .eye-paint{fill:#f4ead9;stroke:#241814;stroke-width:1.5}
+.daruma-art .eye-paint.painted{fill:#16110f}
+.daruma-art.eye-gold .eye-paint.painted{fill:#b4873c}
+.daruma-art.eye-vermilion .eye-paint.painted{fill:#a4141a}
+.daruma-art .eye-paint.just-completed{clip-path:circle(0% at 50% 50%);animation:paintEye .65s cubic-bezier(.23,1,.32,1) forwards}
+@keyframes paintEye{to{clip-path:circle(100% at 50% 50%)}}
+.goal-caption{display:block;max-width:20em;margin:10px auto 0;font:800 .78rem/1.4 var(--d);letter-spacing:-.02em;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.goal-caption small{display:block;margin-top:5px;color:#68615a;font:700 .65rem var(--b);letter-spacing:.1em;text-transform:uppercase}
+.goal-status-dot{display:inline-block;width:7px;height:7px;margin:0 6px 1px 0;border-radius:50%;background:var(--r)}
+.goal-item[data-status="pending"] .goal-status-dot{background:#777}
+.goal-item[data-status="completed"] .goal-status-dot{background:#b58a43}
+.goal-pagination{display:flex;justify-content:center;align-items:center;gap:11px;margin-top:8px}
+.goal-dot{width:10px;height:10px;padding:0;border:1px solid var(--k);border-radius:50%;background:var(--w);cursor:pointer;transition:transform .18s,background .18s}
+.goal-dot[aria-current="true"]{background:var(--r);border-color:var(--r);transform:scale(1.2)}
+.goal-dialog{position:relative;width:min(760px,92vw);max-height:min(88vh,780px);overflow:auto;border:2px solid var(--k);box-shadow:12px 12px 0 var(--r);background:#fff;color:var(--k);padding:clamp(22px,5vw,38px)}
+.goal-dialog::backdrop{background:#090909c9}
+.goal-dialog .x{border-color:var(--k);background:var(--k);color:var(--w)}
+.goal-dialog .goal-detail{display:grid;grid-template-columns:minmax(190px,.8fr) 1.2fr;gap:clamp(18px,4vw,36px);align-items:center}
+.goal-dialog .daruma-art{width:min(100%,240px);margin:0 auto}
+.goal-dialog h3{font:800 clamp(1.15rem,3vw,1.65rem)/1.2 var(--d);margin:12px 44px 12px 0}
+.goal-dialog p{line-height:1.6}
+.goal-dialog .goal-description{font-size:1rem}
+.goal-dialog .goal-dates{margin-top:14px}
+.goal-dialog .goal-review{margin-top:14px}
+.goal-meta{display:flex;flex-wrap:wrap;gap:7px}
+.goal-chip{display:inline-flex;align-items:center;border:1px solid currentColor;padding:3px 8px;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.goal-chip.status{color:var(--r)}
+.goal-description{margin:10px 0 0;font-size:.94rem;line-height:1.5}
+.goal-dates{display:grid;gap:5px;margin:14px 0 0;font-size:.84rem;color:#555}
+.goal-progress{margin-top:18px}
+.goal-progress-label{display:flex;justify-content:space-between;gap:14px;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.goal-progress-track{display:flex;gap:6px;margin-top:8px}
+.goal-progress-step{height:5px;flex:1;background:#e7e2d9}
+.goal-progress-step.is-filled{background:var(--r)}
+.goal-notes{margin-top:14px;padding-top:12px;border-top:1px solid #d5d0c8}
+.goal-notes b{font:800 .78rem var(--d);text-transform:uppercase}
+.goal-review{margin:12px 0 0;color:#7a5415;font-size:.75rem;font-weight:800;letter-spacing:.035em}
+.spotlight-overlay{position:fixed;z-index:100;left:var(--spot-x,50%);top:var(--spot-y,50%);width:380px;height:440px;border-radius:50%;pointer-events:none;visibility:hidden;opacity:0;background:radial-gradient(ellipse at center,transparent 0 68%,rgba(9,9,9,.34) 84%,rgba(9,9,9,.78) 100%);box-shadow:0 0 0 200vmax rgba(9,9,9,.78);transform:translate(-50%,-50%);transition:opacity .26s,visibility .26s,left .28s cubic-bezier(.23,1,.32,1),top .28s cubic-bezier(.23,1,.32,1)}
+.spotlight-label{position:fixed;z-index:101;left:var(--spot-x,50%);top:var(--spot-label-y,50%);width:min(360px,85vw);transform:translate(-50%,-100%) translateY(5px);opacity:0;visibility:hidden;text-align:center;color:#fff;pointer-events:none;text-shadow:0 2px 12px #000b;transition:opacity .2s,transform .24s cubic-bezier(.23,1,.32,1),visibility .24s}
+.spotlight-label span{display:block;margin-bottom:6px;color:#e8cc8d;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.spotlight-label strong{font:800 clamp(1rem,2vw,1.4rem)/1.2 var(--d)}
+body.spotlight-on .spotlight-overlay{visibility:visible;opacity:1}
+body.spotlight-on .spotlight-label{visibility:visible;opacity:1;transform:translate(-50%,-100%)}
+@media (hover:hover) and (pointer:fine){
+  .goal-item.is-lit{z-index:2}
+  .goal-item.is-lit .goal-daruma::before{opacity:1;transform:scale(1.12)}
+  .goal-item.is-lit .daruma-art{transform:translateY(-7px) scale(1.045);filter:drop-shadow(0 20px 24px #24110f70) drop-shadow(0 0 16px #f8edcd94)}
+  .goal-item.is-lit .goal-caption,.goal-daruma:focus-visible .goal-caption{opacity:1;transform:none}
+}
 
 /* CONTACTO */
 .ct{background:var(--k);color:var(--g)}
@@ -134,19 +219,19 @@ dialog .x{position:absolute;right:14px;top:14px;width:40px;height:40px;border:2p
 .personal-note{border-left:3px solid var(--r);padding-left:16px}
 .personal-dialog .lk a{color:var(--r)}
 
-@media (max-width:760px){.ab,.row,.cg,.ex,.grp,.personal-grid{grid-template-columns:1fr}.seal{width:180px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.title span{animation:none}}
+@media (max-width:760px){.ab,.row,.cg,.ex,.grp,.personal-grid,.cert-grid{grid-template-columns:1fr}.seal{width:180px}.cert-grid{gap:0}.goal-carousel{grid-template-columns:38px minmax(0,1fr) 38px;gap:7px}.goal-arrow{width:38px;height:42px}.goal-item{flex-basis:86%}.goal-caption{margin-top:2px;font:800 .72rem/1.4 var(--d);opacity:1;transform:none}.goal-dialog .goal-detail{grid-template-columns:1fr}.goal-dialog .daruma-art{width:min(60%,220px)}.spotlight-overlay,.spotlight-label{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.title span{animation:none}.goal-track{scroll-behavior:auto}.goal-daruma::before,.daruma-art,.goal-dot,.spotlight-overlay,.spotlight-label{transition:none}.goal-dot[aria-current="true"]{transform:none}.daruma-art .eye-paint.just-completed{clip-path:circle(100% at 50% 50%);animation:none}}
 </style>
 </head>
 <body>
-<nav id="nav"><a class="lg" href="#top">BG</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<nav id="nav"><a class="lg" href="#top">BG</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#goals">Logros &amp; Objetivos</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 
 <header class="hero" id="top">
   <p class="wel">WELCOME TO MY WORLD</p>
   <button class="orb" id="orb" aria-pressed="false" aria-label="Invertir colores">+</button>
   <h1 class="title" aria-label="Portafolio"><span>Portafolio</span></h1>
   <i class="pl" style="left:12%;top:30%">+</i><i class="pl" style="left:44%;top:18%">+</i><i class="pl" style="right:10%;top:62%">+</i><i class="pl" style="left:30%;bottom:22%">+</i><i class="pl" style="right:30%;bottom:14%">+</i>
-  <div class="meta"><b>Benjamín González</b><br>Computer Science Engineering<br>Software Developer / Data Enthusiast</div>
+  <div class="meta"><b>Benjamín González</b><br>Ingeniería Civil Informática<br>Desarrollo de software / Datos / Tecnología</div>
   <a class="cue" href="#projects">SCROLL +</a>
 </header>
 
@@ -160,17 +245,39 @@ dialog .x{position:absolute;right:14px;top:14px;width:40px;height:40px;border:2p
 
 <section id="about"><h2 class="st o rv">About me</h2>
   <div class="ab rv"><button type="button" class="seal" id="seal" aria-label="Abrir datos personales"><b>BG</b><small>ベンジャミン</small></button>
-  <p>Soy Benjamín González, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Me interesa desarrollar soluciones tecnológicas que combinen programación, análisis de datos, automatización o cualquier cosa que me haga aprender. Disfruto experimentar con nuevas tecnologías y transformar problemas reales en proyectos funcionales.</p></div>
+  <p>Estudiante de Ingeniería Civil Informática en la Universidad San Sebastián, interesado en el desarrollo de software, el análisis de datos y la automatización de procesos. Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo.</p></div>
 </section>
 
 <section id="detail" style="padding-top:0"><div id="rows"></div></section>
 
 <section class="sk" id="skills"><h2 class="st rv">Skills</h2><div id="grps"></div></section>
 
+<section class="goals" id="goals">
+  <h2 class="st o rv">Logros &amp; Objetivos</h2>
+  <p class="goals-intro rv">Paso a paso, cada propósito toma forma: la constancia convierte la intención en camino.</p>
+  <div class="goal-carousel rv">
+    <button class="goal-arrow" id="goal-prev" type="button" aria-label="Objetivo anterior">&#8592;</button>
+    <div class="goal-track" id="goal-track" tabindex="0" aria-label="Galería horizontal de logros y objetivos"></div>
+    <button class="goal-arrow" id="goal-next" type="button" aria-label="Siguiente objetivo">&#8594;</button>
+  </div>
+  <div class="goal-pagination" id="goal-pagination" role="group" aria-label="Posición en la galería"></div>
+</section>
+
 <section id="experience"><h2 class="st o rv">Experience</h2>
-  <div class="ex rv"><div><h3>Docente en Matemáticas</h3><p>Universidad San Sebastián y de manera particular</p></div>
-  <p>Apoyo académico a estudiantes de distintas carreras de ingeniería y otras áreas desde enseñanza basica a otras carreras como tecnología medica: refuerzo de contenidos, resolución de ejercicios y acompañamiento en asignaturas relacionadas con las Matemáticas.</p></div>
-  <div class="ex nx rv">Próxima experiencia profesional: este espacio queda listo para agregarla.</div>
+  <div class="ex rv"><div><h3>Ingeniería Civil Informática</h3><p>Universidad San Sebastián · 2024 – Actualidad</p></div>
+  <p>Actualmente cursando sexto semestre. Formación orientada a desarrollo de software, análisis de datos, sistemas, redes y resolución de problemas tecnológicos.</p></div>
+  <div class="ex rv"><div><h3>Ayudante de Matemáticas</h3><p>Universidad San Sebastián · Sedes Los Leones y Bellavista</p></div>
+  <p>He participado como ayudante académico para estudiantes de Ingeniería, Geología, Tecnología Médica y Kinesiología. Apoyo en la comprensión de contenidos, resolución de ejercicios y desarrollo del razonamiento lógico. Esta experiencia fortalece mi comunicación efectiva, responsabilidad, organización y capacidad para explicar problemas complejos con claridad.</p></div>
+  <h3 class="rv" style="font:800 1.4rem var(--d);margin:36px 0 0">Formación y certificaciones</h3>
+  <div class="cert-grid">
+    <div class="ex rv"><div><h3>Cisco CCNA 1</h3><p>Certificación completada</p></div></div>
+    <div class="ex rv"><div><h3>Cisco CCNA 2</h3><p>Certificación completada</p></div></div>
+    <div class="ex rv"><div><h3>IBM Data Analysis</h3><p>Curso o certificación completada</p></div></div>
+    <div class="ex rv"><div><h3>Liderazgo USS</h3><p>Formación completada</p></div></div>
+    <div class="ex rv"><div><h3>Primeros Auxilios Psicológicos</h3><p>Formación completada</p></div></div>
+    <div class="ex rv"><div><h3>Comunicación Afectiva Santander</h3><p>Curso completado</p></div></div>
+    <div class="ex in-progress rv"><div><h3>SPEEXX Core USS</h3><p>Preseleccionado; programa no completado</p></div></div>
+  </div>
 </section>
 
 <section class="ct" id="contact"><h2 class="rv">LET'S BUILD<br>SOMETHING <em>GREAT.</em></h2>
@@ -180,30 +287,231 @@ dialog .x{position:absolute;right:14px;top:14px;width:40px;height:40px;border:2p
 <footer>© 2026 Benjamín González</footer>
 
 <dialog id="dlg"></dialog>
+<dialog id="goal-dialog" class="goal-dialog" aria-labelledby="goal-dialog-title">
+  <button class="x" type="button" aria-label="Cerrar detalle">✕</button>
+  <div id="goal-detail"></div>
+</dialog>
+<div class="spotlight-overlay" id="spotlight-overlay" aria-hidden="true"></div>
+<div class="spotlight-label" id="spotlight-label" aria-hidden="true"><span id="spotlight-category"></span><strong id="spotlight-title"></strong></div>
 
 <script>
 /* ===== CONFIGURA AQUÍ ===== */
 const CFG={email:'benjamingonzalezc3@gmail.com',github:'https://github.com/bgonzalezc',linkedin:'https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/'};
 /* p:1 = aparece en la lista de proyectos. r = tu contribución (si lo dejas vacío no se muestra). */
 const D=[
-{n:'ATLAS',b:'ATLAS',t:'Plataforma de emprendimientos',p:1,d:'Plataforma digital que conecta emprendimientos y compradores, centraliza oportunidades comerciales y reduce las barreras del comercio electrónico.',tech:['Supabase','Desarrollo web','GitHub','Vercel'],r:'',l:[['Ver plataforma','https://somosatlas.vercel.app/']]},
-{n:'Análisis de series temporales',b:'DATA ANALYTICS',t:'Análisis de datos y modelos predictivos',p:1,d:'Modelamiento predictivo de las reservas de agua de un embalse con modelos ARIMA: estacionariedad, diferenciación, selección de modelos y evaluación de predicciones.',tech:['R','Estadística','Series temporales','ARIMA'],r:'',l:[]},
-{n:'Python Development',b:'PYTHON',t:'Programación y automatización',d:'Programación y automatización con Python.',tech:['Python','Automatización'],r:'',l:[]},
-{n:'Immich Homelab',b:'IMMICH HOMELAB',t:'Infraestructura y almacenamiento privado',p:1,d:'Infraestructura personal para el respaldo automático y privado de fotografías, como alternativa a los servicios de nube tradicionales.',tech:['Docker','Docker Compose','Linux','Ubuntu','Immich'],r:'',l:[]},
-{n:'Sistemas operativos y Linux',b:'CYBER-SECURITY',t:'Linux, sistemas operativos y administración',d:'He trabajado con Linux y conozco su funcionamiento como sistema operativo: administración de procesos, memoria, sistemas de archivos, permisos, terminal y servicios. También manejo conceptos de redes y seguridad informática.',tech:['Linux','Procesos','Memoria','Sistemas de archivos','Terminal'],r:'',l:[]},
-{n:'Databases',b:'DATABASES',t:'SQL y gestión de bases de datos',d:'Consultas y gestión de bases de datos con SQL.',tech:['SQL'],r:'',l:[]}
+{n:'ATLAS',b:'ATLAS',t:'Emprendimiento tecnológico · Proyecto destacado',p:1,d:'ATLAS es una plataforma que busca conectar distintos actores del ecosistema comercial y facilitar las relaciones entre negocios y compradores. El proyecto aborda la dificultad de hacer visibles oportunidades comerciales y centralizar el descubrimiento de productos y emprendimientos en una experiencia digital orientada al marketplace y la monetización.',tech:['Supabase','GitHub','Vercel','Desarrollo web','APIs'],r:'He participado en el desarrollo del producto digital dentro de un equipo de cinco integrantes, colaborando en la construcción tecnológica y el desarrollo de la plataforma. El trabajo conjunto incluye la integración de servicios y la evolución de la experiencia de usuario.',l:[['Ver plataforma','https://somosatlas.vercel.app/'],['Ver repositorio','https://github.com/bgonzalezc/app-bazares']]},
+{n:'Simulador de planificación de procesos',b:'PROCESS PLANNER',t:'Sistemas operativos · Python',p:1,d:'Proyecto académico que implementa desde cero un simulador de planificación de procesos de corto plazo. El sistema modela estados de ejecución, colas, CPU, bloqueo por E/S y algoritmos FIFO, SJF, SRTF, Round Robin y prioridades, mostrando trazas, diagrama de Gantt y métricas de retorno, respuesta y espera.',tech:['Python','Sistemas operativos','Algoritmos','Colas','Pruebas'],r:'Desarrollé la interfaz de consola y sus flujos para registrar procesos, configurar el quantum de Round Robin y consultar la última simulación.',l:[['Ver en GitHub','https://github.com/bgonzalezc/Planificador-de-procesos']]},
+{n:'Análisis de series temporales',b:'TIME SERIES',t:'Pronóstico estadístico · R',p:1,d:'Proyecto académico de análisis y pronóstico de una serie temporal de un embalse. Se trabajó con 88 observaciones de entrenamiento y 12 de prueba, aplicando prueba ADF, diferenciación de orden 2 y comparación de modelos hasta seleccionar un ARIMA(0,2,3) con AIC 228.64 y Ljung-Box p=0.1223.',tech:['R','Series temporales','ADF','ARIMA','Pronósticos'],r:'Desarrollé el flujo de análisis exploratorio, evaluación de estacionariedad, diferenciación, selección del modelo y revisión de residuos para presentar pronósticos basados en evidencia estadística.',l:[]},
+{n:'Base de datos CVTM',b:'SQL DATABASE',t:'Modelamiento relacional · MySQL',p:1,d:'Proyecto académico grupal para diseñar la base de datos relacional de un centro veterinario y tienda de mascotas. El modelo integra clientes, mascotas, citas, veterinarios, fichas médicas, productos, inventario y ventas, con integridad referencial y pruebas de restricciones.',tech:['SQL','MySQL 8','Modelamiento','JOIN','Integridad'],r:'Participé como integrante del equipo en el diseño y documentación del modelo, las relaciones entre entidades y las consultas de verificación.',l:[['Ver repositorio','https://github.com/bgonzalezc/Bases-de-datos-CVTM']]},
+{n:'Immich Homelab',b:'IMMICH HOMELAB',t:'Infraestructura privada · Contenedores',p:1,d:'Implementación personal de un sistema privado y autohospedado para respaldo de fotografías y videos. El entorno utiliza Windows 11, WSL2, Docker Desktop y Docker Compose para administrar Immich, PostgreSQL y servicios asociados, con monitorización y automatización de tareas.',tech:['Windows 11','WSL2','Docker','Docker Compose','Immich','PowerShell'],r:'Construí la configuración documentada, los scripts de estado y almacenamiento, y la automatización de monitorización mediante el Programador de tareas de Windows.',l:[['Ver en GitHub','https://github.com/bgonzalezc/Immich-Homelab']]},
+{n:'Linux y virtualización',b:'LINUX LAB',t:'Entornos Linux · Trabajo colaborativo',p:1,d:'Proyecto académico grupal con Linux Mint Cinnamon y máquinas virtuales. Se practicó la configuración de sistemas, administración básica, permisos, terminal, servicios y operación de entornos aislados para comprender mejor el funcionamiento de sistemas y redes.',tech:['Linux Mint','Virtualización','Terminal','Sistemas','Redes'],r:'Colaboré en la configuración del entorno, la experimentación técnica y la resolución de problemas dentro del trabajo grupal.',l:[]},
+{n:'JINTOKU',b:'JINTOKU',t:'Emprendimiento educativo · En desarrollo',p:1,d:'Iniciativa educativa orientada a facilitar el acceso a materiales de preparación PAES, ensayos y ejercicios similares a los utilizados en el proceso. La propuesta organiza contenidos por ejes temáticos y busca apoyar el estudio mediante recursos diseñados y reforzamientos académicos.',tech:['Educación','Planificación','Diseño de materiales','Contenido','Modelo de negocio'],r:'Participé en la organización de contenidos, estructura de ejes temáticos, elaboración de ejercicios, diseño de materiales y planificación de clases.',l:[]},
+{n:'Automatización',b:'AUTOMATION',t:'Procesos · Integración de servicios',d:'Experimentos y soluciones orientadas a reducir trabajo repetitivo mediante Google Apps Script, Google Sheets, APIs y programación. Interés aplicado en integrar herramientas y transformar datos de procesos cotidianos en resultados utilizables.',tech:['Google Apps Script','Google Sheets','APIs','Python','Integración'],r:'',l:[]},
+{n:'Ciberseguridad e infraestructura',b:'CYBERSECURITY',t:'Sistemas · Redes · Privacidad',d:'Formación complementaria en redes, Linux, OpenSSH, Docker y virtualización. Mis proyectos permiten aplicar administración básica, conectividad, contenedores, privacidad y seguridad de la configuración en entornos personales y académicos.',tech:['Linux','Redes','OpenSSH','Docker','Virtualización','Git'],r:'',l:[]}
 ];
-const SK={'Lenguajes':['Python','R','SQL'],'Web y APIs':['Node.js','Flask','REST APIs'],'Infraestructura':['Linux','Docker','Git y GitHub'],'Datos':['Análisis de datos','Excel','Automatización']};
+const SK={
+'Programación':['Python','R','JavaScript','C','Julia'],
+'Desarrollo de software':['Flask','Node.js','Backend','APIs REST','Integración de servicios'],
+'Datos y análisis':['Python','R','SQL','Excel','Análisis estadístico','Modelamiento de datos','Series temporales','Pronósticos'],
+'Infraestructura y sistemas':['Linux','Linux Mint','Docker','Docker Compose','Git','GitHub','Redes informáticas','OpenSSH','Virtualización'],
+'Automatización':['Google Apps Script','Google Sheets','Integración de APIs','Automatización de procesos']
+};
+// Edita esta lista para agregar, modificar o quitar objetivos.
+// status: pending | in-progress | completed; dates: YYYY-MM-DD or YYYY-MM; color: red | blue | gold | green | purple | black.
+const GOALS=[
+  {id:'practica-profesional',name:'Prepararme para postular a una práctica profesional',category:'Profesional',status:'in-progress',description:'Fortalecer mi experiencia y portafolio.',startDate:null,targetDate:null,completionDate:null,notes:'',color:'red',eyeStyle:'ink'},
+  {id:'ingenieria-civil-informatica',name:'Terminar Ingeniería Civil Informática',category:'Académico',status:'in-progress',description:'Completar satisfactoriamente mi formación universitaria.',startDate:null,targetDate:null,completionDate:null,notes:'',color:'blue',eyeStyle:'ink'},
+  {id:'atlas',name:'Contribuir al desarrollo de Atlas',category:'Emprendimiento',status:'in-progress',description:'Continuar desarrollando proyectos tecnológicos.',startDate:null,targetDate:null,completionDate:null,notes:'',color:'green',eyeStyle:'ink'}
+];
 const $=s=>document.querySelector(s),tg=a=>'<ul class="tags">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
 const lks=l=>l.length?'<p class="lk">'+l.map(x=>'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+' ↗</a>').join('')+'</p>':'';
+const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* contenido */
 $('#cm').textContent=CFG.email;$('#cm').href='mailto:'+CFG.email;$('#cg').href=CFG.github;$('#cl').href=CFG.linkedin;
-const TZ=[-4,3,-2,5,-5,2],TY=[0,-18,14,-10,16,-14];
-const JK=['起点','解析','自動','記録','防御','設計'];
-$('#ring').innerHTML=D.map((x,i)=>'<div class="card" style="--i:'+i+';--tz:'+TZ[i]+'deg;--ty:'+TY[i]+'px"><div class="omamori-edge"></div><div class="front f'+i+'"><span class="tag">'+x.t+'</span><b class="big">'+x.b+'</b><span class="card-no">0'+(i+1)+' / 作品</span><span class="card-k">'+JK[i]+'</span></div><div class="bk">+</div></div>').join('');
-$('#rows').innerHTML=D.map((x,i)=>x.p?'<article class="row rv"><div class="vis f'+i+'"><b>'+x.b+'</b></div><div><h3>'+x.n+'</h3><p>'+x.d+'</p>'+(x.r?'<p><strong>Mi contribución:</strong> '+x.r+'</p>':'')+tg(x.tech)+lks(x.l)+'</div></article>':'').join('');
+const TZ=[-4,3,-2,5,-5,2,-3,4,-2],TY=[0,-18,14,-10,16,-14,8,-12,18];
+const JK=['起点','解析','予測','設計','記録','防御','教育','自動','安全'];
+$('#ring').innerHTML=D.map((x,i)=>'<div class="card" role="button" tabindex="-1" aria-label="Ver '+x.n+'" style="--i:'+i+';--tz:'+TZ[i]+'deg;--ty:'+TY[i]+'px"><div class="omamori-edge"></div><div class="front f'+(i%6)+'"><span class="tag">'+x.t+'</span><b class="big">'+x.b+'</b><span class="card-no">0'+(i+1)+' / 作品</span><span class="card-k">'+JK[i]+'</span></div><div class="bk">+</div></div>').join('');
+$('#rows').innerHTML=D.map((x,i)=>x.p?'<article class="row rv"><div class="vis f'+(i%6)+'"><b>'+x.b+'</b></div><div><h3>'+x.n+'</h3><p>'+x.d+'</p>'+(x.r?'<p><strong>Mi contribución:</strong> '+x.r+'</p>':'')+tg(x.tech)+lks(x.l)+'</div></article>':'').join('');
 $('#grps').innerHTML=Object.keys(SK).map(k=>'<div class="grp rv"><h3>'+k+'</h3><ul class="tags l">'+SK[k].map(s=>'<li>'+s+'</li>').join('')+'</ul></div>').join('');
+const goalStatus={
+  pending:{label:'Pendiente',painted:0},
+  'in-progress':{label:'En progreso',painted:1},
+  completed:{label:'Cumplido',painted:2}
+};
+const goalColors={
+  red:['#761317','#bd1d22','#e34a36','#7d1518'],
+  blue:['#102b4b','#245b8d','#72a8cd','#173652'],
+  gold:['#503b11','#a77b20','#e5c15f','#5b410e'],
+  green:['#12382b','#287253','#75a87b','#173d30'],
+  purple:['#302047','#694a8b','#a78bc2','#39264e'],
+  black:['#111111','#34302e','#726b60','#1a1716']
+};
+const eyeStyles={ink:'eye-ink',gold:'eye-gold',vermilion:'eye-vermilion'};
+function formatGoalDate(value){
+  if(!value)return 'No definida';
+  if(!/^\d{4}-\d{2}(-\d{2})?$/.test(value))return 'Fecha inválida';
+  const date=value.length===7?value+'-01':value;
+  const parsed=new Date(date+'T00:00:00Z');
+  if(Number.isNaN(parsed.getTime())||parsed.toISOString().slice(0,10)!==date)return 'Fecha inválida';
+  return new Intl.DateTimeFormat('es-CL',{year:'numeric',month:'long',day:value.length===10?'numeric':undefined,timeZone:'UTC'}).format(parsed);
+}
+function isNewlyCompleted(goal){
+  const key='portfolio-goal-status:'+goal.id;
+  try{
+    const previous=localStorage.getItem(key);
+    localStorage.setItem(key,goal.status);
+    return goal.status==='completed'&&previous!==null&&previous!=='completed';
+  }catch(error){
+    console.warn('No se pudo guardar el estado anterior del objetivo para animar el cambio de ojo.',error);
+    return false;
+  }
+}
+function darumaSvg(goal,context,animateCompletion){
+  const status=goalStatus[goal.status];
+  if(!status)throw new Error('Estado de objetivo no válido: '+goal.id);
+  const suffix=goal.id.replace(/[^a-z0-9_-]/gi,'-')+'-'+context;
+  const colors=goalColors[goal.color],eyeStyle=eyeStyles[goal.eyeStyle];
+  if(!colors)throw new Error('Color de Daruma no válido: '+goal.id);
+  if(!eyeStyle)throw new Error('Estilo de ojos no válido: '+goal.id);
+  const bodyPath='M120 16C65 16 24 61 24 137c0 61 37 94 96 102 59-8 96-41 96-102C216 61 175 16 120 16Z';
+  const eye=(x,painted,animate)=>'<circle class="eye-ring" cx="'+x+'" cy="105" r="13"/><circle class="eye-paint'+(painted?' painted':'')+(animate?' just-completed':'')+'" cx="'+x+'" cy="105" r="8"/>';
+  const leftPainted=status.painted>0,rightPainted=status.painted>1;
+  return '<svg class="daruma-art '+eyeStyle+'" viewBox="0 0 240 260" role="img" aria-label="Daruma de '+escapeHTML(goal.name)+': '+status.label.toLowerCase()+'" style="--daruma-lacquer:url(#'+suffix+'-lacquer);--daruma-gold:url(#'+suffix+'-gold);--daruma-ivory:url(#'+suffix+'-ivory);--daruma-grain:url(#'+suffix+'-grain)">'+
+    '<defs>'+
+      '<linearGradient id="'+suffix+'-lacquer" x1="20%" y1="8%" x2="83%" y2="100%"><stop stop-color="'+colors[0]+'"/><stop offset=".34" stop-color="'+colors[1]+'"/><stop offset=".62" stop-color="'+colors[2]+'"/><stop offset="1" stop-color="'+colors[3]+'"/></linearGradient>'+
+      '<linearGradient id="'+suffix+'-gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#f8e6a8"/><stop offset=".42" stop-color="#b58a43"/><stop offset=".7" stop-color="#f2d88c"/><stop offset="1" stop-color="#8d632b"/></linearGradient>'+
+      '<linearGradient id="'+suffix+'-ivory" x1="15%" y1="0%" x2="85%" y2="100%"><stop stop-color="#fff9e9"/><stop offset=".68" stop-color="#eadcc3"/><stop offset="1" stop-color="#c5a77c"/></linearGradient>'+
+      '<pattern id="'+suffix+'-grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".8" fill="#ffe1a0"/><circle cx="10" cy="9" r=".55" fill="#4a1012"/></pattern>'+
+      '<filter id="'+suffix+'-shadow" x="-30%" y="-20%" width="160%" height="160%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#24110f" flood-opacity=".28"/></filter>'+
+      '<filter id="'+suffix+'-soft"><feGaussianBlur stdDeviation="7"/></filter>'+
+    '</defs>'+
+    '<ellipse cx="120" cy="247" rx="72" ry="9" fill="#211614" opacity=".16" filter="url(#'+suffix+'-soft)"/>'+
+    '<path class="body" d="'+bodyPath+'" fill="var(--daruma-lacquer)" filter="url(#'+suffix+'-shadow)"/>'+
+    '<path class="body-texture" d="'+bodyPath+'" fill="url(#'+suffix+'-grain)"/>'+
+    '<ellipse cx="77" cy="116" rx="17" ry="75" fill="#fff" opacity=".1" filter="url(#'+suffix+'-soft)"/>'+
+    '<path class="trim" d="M50 66C68 39 91 29 120 29s52 10 70 37M44 147c8 44 31 68 76 76 45-8 68-32 76-76"/>'+
+    '<path class="fine-trim" d="M58 67c17-20 37-29 62-29s45 9 62 29"/>'+
+    '<path d="M81 203q39-29 78 0v12q-39 20-78 0z" fill="#5b1216" opacity=".48"/>'+
+    '<circle cx="120" cy="206" r="13" fill="none" stroke="url(#'+suffix+'-gold)" stroke-width="2"/>'+
+    '<path d="M120 196v20m-8-10h16m-14-6 12 12m0-12-12 12" stroke="url(#'+suffix+'-gold)" stroke-width="1.5"/>'+
+    '<path class="face" d="M60 75c4-26 26-40 60-40s56 14 60 40c3 24-13 43-60 43S57 99 60 75Z"/>'+
+    '<path class="trim" d="M68 76c4-20 22-31 52-31s48 11 52 31"/>'+
+    '<path class="brow" d="m78 82 21 5m63-5-21 5"/>'+
+    eye(88,leftPainted,false)+eye(152,rightPainted,animateCompletion)+
+    '<path d="M120 91v10" stroke="#9e2730" stroke-width="2" stroke-linecap="round"/>'+
+    '<path d="M71 112q9 9 18 7m80-7q-9 9-18 7" fill="none" stroke="#a98a56" stroke-width="1.5"/>'+
+    '<path d="M41 154q9 39 38 55m120-55q-9 39-38 55" fill="none" stroke="url(#'+suffix+'-gold)" stroke-width="2" opacity=".85"/>'+
+  '</svg>';
+}
+const goalTrack=$('#goal-track'),goalPagination=$('#goal-pagination'),goalDialog=$('#goal-dialog');
+let goalIndex=0;
+const goalIds=new Set();
+GOALS.forEach(goal=>{
+  if(!goal.id||goalIds.has(goal.id))throw new Error('Cada objetivo debe tener un id único: '+goal.id);
+  goalIds.add(goal.id);
+});
+function goalDates(goal){
+  return '<div class="goal-dates"><span>Inicio: '+formatGoalDate(goal.startDate)+'</span>'+
+    '<span>Fecha objetivo: '+formatGoalDate(goal.targetDate)+'</span>'+
+    (goal.status==='completed'?'<span>Cumplimiento: '+formatGoalDate(goal.completionDate)+'</span>':'')+'</div>';
+}
+function renderGoal(goal,index){
+  const status=goalStatus[goal.status];
+  if(!status)throw new Error('Estado de objetivo no válido: '+goal.id);
+  const celebrate=isNewlyCompleted(goal);
+  return '<article class="goal-item" data-index="'+index+'" data-status="'+escapeHTML(goal.status)+'"><button class="goal-daruma" type="button" data-goal-id="'+escapeHTML(goal.id)+'" aria-label="Ver '+escapeHTML(goal.name)+', categoría '+escapeHTML(goal.category)+', '+status.label.toLowerCase()+'">'+
+    darumaSvg(goal,'card',celebrate)+
+    '<span class="goal-caption"><span>'+escapeHTML(goal.name)+'</span><small><i class="goal-status-dot"></i>'+status.label+'</small></span>'+
+    '</button></article>';
+}
+function goalProgress(goal){
+  const completedEyes=goalStatus[goal.status].painted;
+  return '<div class="goal-progress" aria-label="Progreso: '+completedEyes+' de 2 ojos pintados"><div class="goal-progress-label"><span>Progreso</span><strong>'+completedEyes+' / 2 ojos</strong></div><div class="goal-progress-track" aria-hidden="true">'+
+    '<span class="goal-progress-step'+(completedEyes>0?' is-filled':'')+'"></span><span class="goal-progress-step'+(completedEyes>1?' is-filled':'')+'"></span></div></div>';
+}
+function renderGoalDialog(goal){
+  const status=goalStatus[goal.status];
+  $('#goal-detail').innerHTML='<div class="goal-detail"><div>'+darumaSvg(goal,'detail',false)+'</div><div>'+
+    '<div class="goal-meta"><span class="goal-chip">'+escapeHTML(goal.category)+'</span><span class="goal-chip status">'+status.label+'</span></div>'+
+    '<h3 id="goal-dialog-title">'+escapeHTML(goal.name)+'</h3><p class="goal-description">'+escapeHTML(goal.description)+'</p>'+
+    goalDates(goal)+goalProgress(goal)+'<div class="goal-notes"><b>Notas</b><p>'+(goal.notes?escapeHTML(goal.notes):'Sin notas adicionales.')+'</p></div>'+
+    '</div></div>';
+  goalDialog.showModal();
+}
+goalTrack.innerHTML=GOALS.map(renderGoal).join('');
+goalPagination.innerHTML=GOALS.map((goal,index)=>'<button class="goal-dot" type="button" data-index="'+index+'" aria-label="Ir a '+escapeHTML(goal.name)+'" aria-current="'+(index===0)+'"></button>').join('');
+const goalPrev=$('#goal-prev'),goalNext=$('#goal-next'),goalReduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const spotlight=$('#spotlight-overlay'),spotlightLabel=$('#spotlight-label'),litCategory=$('#spotlight-category'),litTitle=$('#spotlight-title');
+const canSpotlight=matchMedia('(hover:hover) and (pointer:fine)').matches;
+let litItem=null;
+function positionSpotlight(){
+  if(!litItem)return;
+  const rect=litItem.querySelector('.daruma-art').getBoundingClientRect();
+  if(rect.bottom<0||rect.top>innerHeight||rect.right<0||rect.left>innerWidth){hideSpotlight();return}
+  const x=rect.left+rect.width/2,y=rect.top+rect.height/2,labelY=Math.max(84,rect.top-12);
+  [spotlight,spotlightLabel].forEach(element=>element.style.setProperty('--spot-x',x+'px'));
+  spotlight.style.setProperty('--spot-y',y+'px');
+  spotlightLabel.style.setProperty('--spot-label-y',labelY+'px');
+}
+function showSpotlight(item){
+  if(!canSpotlight)return;
+  litItem=item;
+  item.classList.add('is-lit');
+  const goal=GOALS.find(entry=>entry.id===item.querySelector('[data-goal-id]').dataset.goalId);
+  if(!goal)return;
+  litCategory.textContent=goal.category;
+  litTitle.textContent=goal.name;
+  document.body.classList.add('spotlight-on');
+  positionSpotlight();
+}
+function hideSpotlight(){
+  if(litItem)litItem.classList.remove('is-lit');
+  litItem=null;
+  document.body.classList.remove('spotlight-on');
+}
+goalTrack.querySelectorAll('.goal-item').forEach(item=>{
+  item.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'||event.pointerType==='pen')showSpotlight(item)});
+  item.addEventListener('pointerleave',()=>{if(litItem===item)hideSpotlight()});
+});
+addEventListener('scroll',positionSpotlight,{passive:true});
+addEventListener('resize',positionSpotlight);
+goalTrack.addEventListener('scroll',positionSpotlight,{passive:true});
+function goToGoal(index){
+  const cards=[].slice.call(goalTrack.querySelectorAll('.goal-item'));
+  if(!cards.length)return;
+  goalIndex=Math.max(0,Math.min(index,cards.length-1));
+  cards[goalIndex].scrollIntoView({behavior:goalReduce?'auto':'smooth',block:'nearest',inline:'center'});
+  updateGoalControls();
+}
+function updateGoalControls(){
+  goalPrev.disabled=goalIndex===0;goalNext.disabled=goalIndex===GOALS.length-1;
+  [].slice.call(goalPagination.children).forEach((dot,index)=>dot.setAttribute('aria-current',index===goalIndex?'true':'false'));
+}
+goalPrev.addEventListener('click',()=>goToGoal(goalIndex-1));
+goalNext.addEventListener('click',()=>goToGoal(goalIndex+1));
+goalPagination.addEventListener('click',event=>{
+  const dot=event.target.closest('button[data-index]');
+  if(dot)goToGoal(Number(dot.dataset.index));
+});
+goalTrack.addEventListener('click',event=>{
+  const button=event.target.closest('button[data-goal-id]');
+  if(!button)return;
+  const goal=GOALS.find(item=>item.id===button.dataset.goalId);
+  if(goal)renderGoalDialog(goal);
+});
+goalDialog.querySelector('.x').addEventListener('click',()=>goalDialog.close());
+goalDialog.addEventListener('click',event=>{if(event.target===goalDialog)goalDialog.close()});
+goalTrack.addEventListener('keydown',event=>{
+  if(event.key==='ArrowRight')goToGoal(goalIndex+1);
+  if(event.key==='ArrowLeft')goToGoal(goalIndex-1);
+});
+const goalObserver=new IntersectionObserver(entries=>{
+  const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+  if(visible){goalIndex=Number(visible.target.dataset.index);updateGoalControls()}
+},{root:goalTrack,threshold:.65});
+goalTrack.querySelectorAll('.goal-item').forEach(card=>goalObserver.observe(card));
+updateGoalControls();
 
 /* modal */
 const dlg=$('#dlg');
@@ -249,7 +557,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(x=>io.observe(x));
 const links=[].slice.call(document.querySelectorAll('nav a[href^="#"]:not(.lg)'));
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
-['about','projects','skills','experience','contact'].forEach(id=>so.observe(document.getElementById(id)));
+['about','projects','skills','goals','experience','contact'].forEach(id=>so.observe(document.getElementById(id)));
 
 /* formulario: abre tu correo con el mensaje listo (sin servidor) */
 $('#fm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
