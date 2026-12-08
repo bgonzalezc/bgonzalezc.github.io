@@ -1,1 +1,57 @@
-# bgonzalezc.github.io
+# Portafolio · Benjamín González
+
+Portafolio personal de **Benjamín González (VISAQ)**, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Muestra mis proyectos, habilidades, logros, experiencia y formación en desarrollo de software, análisis de datos, automatización e infraestructura.
+
+🔗 **Sitio:** https://bgonzalezc.github.io
+
+![Vista previa del portafolio](og-image.png)
+
+## Características
+
+- **Bilingüe (ES / EN):** botón en el menú para cambiar de idioma. La elección se guarda en el navegador, y la primera visita usa el idioma del navegador.
+- **Ruleta 3D de proyectos:** tarjetas con estilo *omamori* que se arrastran, se giran con las flechas o con el teclado, y abren el detalle de cada proyecto.
+- **Logros y metas con Daruma:** cada meta es un Daruma ilustrado en SVG. Un ojo pintado indica que la meta está en progreso y los dos ojos, que está cumplida.
+- **Diseño adaptable:** menú a pantalla completa en celular y ruleta ajustada a pantallas pequeñas.
+- **Accesibilidad:** navegación por teclado, enlace para saltar al contenido, textos alternativos y respeto por la opción de *reducir movimiento* del sistema.
+- **Rendimiento:** un solo archivo HTML sin dependencias ni proceso de compilación. La animación de la ruleta se pausa cuando no está en pantalla.
+- **SEO:** metadatos Open Graph y Twitter, imagen para compartir en redes, datos estructurados (schema.org), `sitemap.xml` y `robots.txt`.
+
+## Tecnologías
+
+HTML, CSS y JavaScript sin frameworks · SVG · Google Fonts · GitHub Pages
+
+## Cómo editar el contenido
+
+Todo el contenido está en el `<script>` de `index.html`:
+
+| Qué cambiar | Dónde |
+| --- | --- |
+| Correo, GitHub y LinkedIn | `CFG` |
+| Textos fijos de la página (ES / EN) | `T` |
+| Proyectos | `D` (`p:1` = aparece en "Detalle de proyectos") |
+| Habilidades | `SK` (traducciones en `TT`) |
+| Experiencia y certificaciones | `EXP` y `CERTS` |
+| Logros y metas (Daruma) | `GOALS` |
+
+Cada texto se puede escribir como `{es:'…', en:'…'}` para que tenga versión en ambos idiomas.
+
+En `GOALS`:
+
+- `status`: `pending` (sin ojos), `in-progress` (un ojo) o `completed` (dos ojos)
+- `color`: `red`, `blue`, `gold`, `green`, `purple` o `black`
+- `eyeStyle`: `ink`, `gold` o `vermilion`
+- `kanji`: el carácter que aparece en el vientre del Daruma
+- Fechas opcionales: `startDate`, `targetDate` y `completionDate`, en formato `YYYY`, `YYYY-MM` o `YYYY-MM-DD`
+
+## Ver en local
+
+```bash
+git clone https://github.com/bgonzalezc/bgonzalezc.github.io.git
+cd bgonzalezc.github.io
+python3 -m http.server 8000   # luego abre http://localhost:8000
+```
+
+## Contacto
+
+- GitHub: [@bgonzalezc](https://github.com/bgonzalezc)
+- LinkedIn: [Benjamín González Carrasco](https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/)
