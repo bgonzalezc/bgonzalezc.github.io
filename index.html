@@ -212,6 +212,8 @@ input::placeholder,textarea::placeholder{color:#fffa}
 form button{font:800 .9rem var(--d);padding:16px;border:0;background:var(--r);color:#fff;cursor:pointer;transition:background .2s,color .2s}
 form button:hover{background:var(--w);color:var(--k)}
 .fnote{margin:0;font-size:.78rem;color:#999}
+.fnote.ok{color:#5fd18e;font-weight:700}.fnote.err{color:#ff8a80;font-weight:700}
+form button:disabled{opacity:.6;cursor:wait}
 footer{background:var(--k);color:#777;padding:0 var(--px) 30px;font-size:.8rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 footer a{color:#aaa;text-decoration:none}footer a:hover{color:var(--r)}
 
@@ -327,7 +329,7 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
 
 <section class="ct" id="contact"><h2 class="rv" data-i-html="ct.t">CONSTRUYAMOS<br>ALGO <em>GRANDE.</em></h2>
   <div class="cg rv"><div><a id="cm" href="#"></a><a id="cg" href="#" target="_blank" rel="noopener">GitHub ↗</a><a id="cl" href="#" target="_blank" rel="noopener">LinkedIn ↗</a><a data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a></div>
-  <form id="fm"><input name="n" autocomplete="name" data-i-ph="ct.n" placeholder="Nombre" data-i-al="ct.n" aria-label="Nombre" required><input name="e" type="email" autocomplete="email" data-i-ph="ct.e" placeholder="Tu correo" data-i-al="ct.e" aria-label="Tu correo" required><textarea name="m" rows="5" data-i-ph="ct.m" placeholder="Mensaje" data-i-al="ct.m" aria-label="Mensaje" required></textarea><button data-i="ct.send">ENVIAR MENSAJE</button><p class="fnote" data-i="ct.note">Se abrirá tu aplicación de correo con el mensaje listo.</p></form></div>
+  <form id="fm"><input name="n" autocomplete="name" data-i-ph="ct.n" placeholder="Nombre" data-i-al="ct.n" aria-label="Nombre" required><input name="e" type="email" autocomplete="email" data-i-ph="ct.e" placeholder="Tu correo" data-i-al="ct.e" aria-label="Tu correo" required><textarea name="m" rows="5" data-i-ph="ct.m" placeholder="Mensaje" data-i-al="ct.m" aria-label="Mensaje" required></textarea><input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true"><button id="fsend" data-i="ct.send">ENVIAR MENSAJE</button><p class="fnote" id="fstatus" role="status" aria-live="polite" data-i="ct.note">Te responderé a tu correo lo antes posible.</p></form></div>
 </section>
 </main>
 <footer><span>© <span id="yr">2026</span> Benjamín González</span><a href="#top" data-i="ft.top">Volver arriba ↑</a></footer>
@@ -340,7 +342,8 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
 
 <script>
 /* ===== CONFIGURA AQUÍ ===== */
-const CFG={email:'benjamingonzalezc3@gmail.com',github:'https://github.com/bgonzalezc',linkedin:'https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/'};
+/* goatcounter: el código de tu cuenta de GoatCounter (por ejemplo 'visaq' si tu panel es visaq.goatcounter.com). Vacío = sin estadísticas. */
+const CFG={goatcounter:'visaq',email:'benjamingonzalezc3@gmail.com',github:'https://github.com/bgonzalezc',linkedin:'https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/'};
 
 /* ===== TEXTOS (ES / EN) ===== */
 const T={
@@ -356,7 +359,7 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'st.pending':'Pendiente','st.in-progress':'En progreso','st.completed':'Cumplido',
 'g.progress':'Progreso','g.eyes':'ojos','g.start':'Inicio','g.target':'Fecha objetivo','g.done':'Cumplido el','g.notes':'Notas','g.daruma':'Daruma de',
 'exp.t':'Experiencia','exp.certs':'Formación y certificaciones','c.done':'Completado','c.view':'Ver credencial','c.wip':'Preseleccionado',
-'ct.t':'CONSTRUYAMOS<br>ALGO <em>GRANDE.</em>','ct.n':'Nombre','ct.e':'Tu correo','ct.m':'Mensaje','ct.send':'ENVIAR MENSAJE','ct.note':'Se abrirá tu aplicación de correo con el mensaje listo.','ct.subject':'Contacto desde tu portafolio: ',
+'ct.t':'CONSTRUYAMOS<br>ALGO <em>GRANDE.</em>','ct.n':'Nombre','ct.e':'Tu correo','ct.m':'Mensaje','ct.send':'ENVIAR MENSAJE','ct.note':'Te responderé a tu correo lo antes posible.','ct.sending':'Enviando…','ct.ok':'¡Mensaje enviado! Te responderé pronto.','ct.err':'No se pudo enviar. Se abrirá tu aplicación de correo con el mensaje listo.','ct.subject':'Contacto desde tu portafolio: ',
 'ft.top':'Volver arriba ↑','cv.dl':'Descargar CV','close':'Cerrar','lang.btn':'EN','lang.al':'Switch to English',
 'doc.title':'Benjamín González | Desarrollo de software, datos y automatización','doc.desc':'Portafolio de Benjamín González, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Desarrollo de software, análisis de datos, automatización e infraestructura.',
 'p.title':'Conóceme, VISAQ','p.sub':'Benjamín González · 22 años','p.h1':'Mi persona','p.t1':'En realidad nadie me llama Benjamín: casi todos me llaman <strong>VISAQ</strong>. Me gusta la música y me encantan los animes.','p.h2':'Mi familia','p.t2':'Amo profundamente a mi familia.','p.h3':'Katalina','p.t3':'Tengo una novia que se llama Katalina, y ella está incluida en todos mis sueños :3','p.h4':'Mi sueño','p.t4':'Quiero aprender siempre, crear algo grande y dejar una huella importante en el mundo. También sueño con conocer Japón.','p.song':'Escuchar “Nights” — Frank Ocean ↗'},
@@ -372,7 +375,7 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'st.pending':'Pending','st.in-progress':'In progress','st.completed':'Achieved',
 'g.progress':'Progress','g.eyes':'eyes','g.start':'Started','g.target':'Target date','g.done':'Achieved on','g.notes':'Notes','g.daruma':'Daruma for',
 'exp.t':'Experience','exp.certs':'Training & certifications','c.done':'Completed','c.view':'View credential','c.wip':'Shortlisted',
-'ct.t':'LET’S BUILD<br>SOMETHING <em>GREAT.</em>','ct.n':'Name','ct.e':'Your email','ct.m':'Message','ct.send':'SEND MESSAGE','ct.note':'Your email app will open with the message ready to send.','ct.subject':'Contact from your portfolio: ',
+'ct.t':'LET’S BUILD<br>SOMETHING <em>GREAT.</em>','ct.n':'Name','ct.e':'Your email','ct.m':'Message','ct.send':'SEND MESSAGE','ct.note':'I’ll reply to your email as soon as possible.','ct.sending':'Sending…','ct.ok':'Message sent! I’ll get back to you soon.','ct.err':'Couldn’t send it. Your email app will open with the message ready.','ct.subject':'Contact from your portfolio: ',
 'ft.top':'Back to top ↑','cv.dl':'Download résumé','close':'Close','lang.btn':'ES','lang.al':'Cambiar a español',
 'doc.title':'Benjamín González | Software development, data & automation','doc.desc':'Portfolio of Benjamín González, Computer Engineering student at Universidad San Sebastián. Software development, data analysis, automation and infrastructure.',
 'p.title':'Meet VISAQ','p.sub':'Benjamín González · 22 years old','p.h1':'About me','p.t1':'Nobody actually calls me Benjamín: almost everyone calls me <strong>VISAQ</strong>. I love music and I’m a big anime fan.','p.h2':'My family','p.t2':'I love my family deeply.','p.h3':'Katalina','p.t3':'I have a girlfriend named Katalina, and she’s part of every dream I have :3','p.h4':'My dream','p.t4':'To keep learning, build something great and leave a meaningful mark on the world. I also dream of visiting Japan.','p.song':'Listen to “Nights” — Frank Ocean ↗'}
@@ -663,7 +666,7 @@ function applyLang(){
   $$('[data-i-html]').forEach(el=>el.innerHTML=t(el.dataset.iHtml));
   $$('[data-i-ph]').forEach(el=>el.placeholder=t(el.dataset.iPh));
   $$('[data-i-al]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.iAl)));
-  $$('[data-cv]').forEach(a=>a.href='cv/CV_Benjamin_Gonzalez_'+lang.toUpperCase()+'.pdf');
+  $$('[data-cv]').forEach(a=>{a.href='cv/CV_Benjamin_Gonzalez_'+lang.toUpperCase()+'.pdf';a.dataset.goatcounterClick='descarga-cv-'+lang});
   const lb=$('#lang');lb.textContent=t('lang.btn');lb.setAttribute('aria-label',t('lang.al'));
   menu.textContent=t(nav.classList.contains('open')?'nav.close':'nav.menu');
   renderRows();renderSkills();renderExp();renderGoals();renderRing();
@@ -681,9 +684,33 @@ const links=$$('#links a');
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id==='detail'?'projects':e.target.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
 ['about','projects','detail','skills','goals','experience','contact'].forEach(id=>so.observe(document.getElementById(id)));
 
-/* ===== FORMULARIO (abre el correo, sin servidor) ===== */
-$('#fm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
-  location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(t('ct.subject')+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')});
+/* ===== FORMULARIO =====
+   Envía el mensaje con FormSubmit (formsubmit.co), sin servidor propio.
+   La primera vez FormSubmit manda un correo de activación a CFG.email: hay que confirmarlo una sola vez.
+   Si el envío falla, abre la aplicación de correo como respaldo. */
+const fm=$('#fm'),fstatus=$('#fstatus'),fsend=$('#fsend');
+function mailtoFallback(f){location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(t('ct.subject')+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')}
+function setStatus(k,cls){fstatus.textContent=t(k);fstatus.className='fnote'+(cls?' '+cls:'');fstatus.dataset.i=k}
+fm.addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target;
+  if(f._honey.value)return;
+  fsend.disabled=true;setStatus('ct.sending');
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/'+CFG.email,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({name:f.n.value,email:f.e.value,message:f.m.value,_subject:t('ct.subject')+f.n.value,_replyto:f.e.value,_template:'table',_captcha:'false'})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||String(j.success)!=='true')throw new Error(j.message||r.status);
+    setStatus('ct.ok','ok');f.reset();
+  }catch(err){
+    console.warn('FormSubmit:',err);setStatus('ct.err','err');setTimeout(()=>mailtoFallback(f),1200);
+  }finally{fsend.disabled=false}
+});
+
+/* ===== ESTADÍSTICAS (GoatCounter, sin cookies) ===== */
+if(CFG.goatcounter&&!/^(localhost|127\.|file)/.test(location.hostname||'file')){
+  const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';
+  g.dataset.goatcounter='https://'+CFG.goatcounter+'.goatcounter.com/count';document.body.appendChild(g);
+}
 </script>
 </body>
 </html>
