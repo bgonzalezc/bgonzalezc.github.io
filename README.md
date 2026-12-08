@@ -16,6 +16,15 @@ Portafolio personal de **Benjamín González (VISAQ)**, estudiante de Ingenierí
 - **Rendimiento:** un solo archivo HTML sin dependencias ni proceso de compilación. La animación de la ruleta se pausa cuando no está en pantalla.
 - **SEO:** metadatos Open Graph y Twitter, imagen para compartir en redes, datos estructurados (schema.org), `sitemap.xml` y `robots.txt`.
 
+## CV
+
+El CV está en `cv/`, con el mismo diseño del portafolio:
+
+- `cv/index.html`: plantilla editable. Ábrela en el navegador; con `?lang=en` se ve la versión en inglés.
+- `cv/CV_Benjamin_Gonzalez_ES.pdf` y `cv/CV_Benjamin_Gonzalez_EN.pdf`: los PDF que se descargan desde el botón "Descargar CV".
+
+Para regenerar los PDF después de editar la plantilla, abre `cv/index.html` en Chrome y usa **Imprimir → Guardar como PDF** (tamaño A4, márgenes "Ninguno" y "Gráficos de fondo" activado).
+
 ## Tecnologías
 
 HTML, CSS y JavaScript sin frameworks · SVG · Google Fonts · GitHub Pages
