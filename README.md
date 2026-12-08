@@ -25,6 +25,19 @@ El CV está en `cv/`, con el mismo diseño del portafolio:
 
 Para regenerar los PDF después de editar la plantilla, abre `cv/index.html` en Chrome y usa **Imprimir → Guardar como PDF** (tamaño A4, márgenes "Ninguno" y "Gráficos de fondo" activado).
 
+## Formulario de contacto
+
+El formulario envía los mensajes a tu correo con [FormSubmit](https://formsubmit.co), sin crear cuenta. La primera vez que alguien lo use, FormSubmit te manda un correo de activación a la dirección de `CFG.email`; confírmalo **una sola vez**. Si el envío falla, el formulario abre la aplicación de correo del visitante como respaldo.
+
+## Estadísticas de visitas
+
+El sitio usa [GoatCounter](https://www.goatcounter.com), que es gratis, no usa cookies y respeta la privacidad. Para activarlo:
+
+1. Crea una cuenta en goatcounter.com y elige un código, por ejemplo `visaq`, para que tu panel sea `visaq.goatcounter.com`.
+2. Pon ese código en `CFG.goatcounter` dentro de `index.html`.
+
+Además de las visitas, se cuentan las descargas del CV (`descarga-cv-es` y `descarga-cv-en`).
+
 ## Tecnologías
 
 HTML, CSS y JavaScript sin frameworks · SVG · Google Fonts · GitHub Pages
