@@ -134,7 +134,7 @@ opacity:.2;z-index:0;border-radius:50%;pointer-events:none}
 .mem p{margin:0 0 .9em}.mem b{color:#fff}
 .mem .tags{gap:6px;margin:1em 0}.mem .tags li{border:1px solid #8fd8ff88;padding:.2em .7em;font-weight:500;font-size:.95em}
 .mem .lk a{color:#8fd8ff;font-size:.95em;margin-right:1.2em}.mem .lk a:hover{color:#fff}
-.tray{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,24px) clamp(10px,1.4vw,18px);padding:clamp(16px,2vw,26px);border:1px solid #ffffff22;border-radius:6px;background:linear-gradient(#151515,#0b0b0b);box-shadow:inset 0 1px 0 #ffffff14}
+.tray{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.8vw,24px) clamp(10px,1.4vw,18px);padding:clamp(16px,2vw,26px);border:1px solid #ffffff22;border-radius:6px;background:linear-gradient(#151515,#0b0b0b);box-shadow:inset 0 1px 0 #ffffff14}
 .tray-h{grid-column:1/-1;display:flex;justify-content:space-between;margin:0;font:700 .64rem var(--b);letter-spacing:.18em;text-transform:uppercase;opacity:.55}
 .sd{--sh:#1d1d1f;position:relative;display:block;width:100%;aspect-ratio:24/32;padding:0;border:0;background:none;color:inherit;cursor:grab;touch-action:pan-y;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;container-type:inline-size;filter:drop-shadow(0 8px 10px #000b);transition:transform .2s}
 @media (hover:hover){.sd:not(.out):hover{transform:translateY(-5px) rotate(-2deg)}}
@@ -168,6 +168,45 @@ opacity:.2;z-index:0;border-radius:50%;pointer-events:none}
 .f4{background:var(--k);--fg:var(--w)}.f4::before{content:"";position:absolute;inset:14px;border:1px solid var(--r);background:radial-gradient(circle,var(--r) 0 3px,transparent 4px) 0 0/24px 24px}
 .f5{background:var(--w)}.f5::before{content:"";position:absolute;right:-15%;top:-20%;width:74%;aspect-ratio:1;background:var(--r);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 56%,79% 91%,50% 70%,21% 91%,32% 56%,2% 35%,39% 35%)}
 
+/* EN ACCIÓN (galería) */
+.shots-intro{margin:-8px 0 30px;max-width:40em;color:#555}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:clamp(22px,3vw,40px)}
+.shot{margin:0;display:flex;flex-direction:column}
+.shot-b{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;border:3px solid var(--k);background:#111;cursor:zoom-in;overflow:hidden;box-shadow:8px 8px 0 var(--k);transition:transform .2s,box-shadow .2s}
+.shot-b:hover,.shot-b:focus-visible{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--r);outline:none}
+.shot-b img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+.shot-b.c img{object-fit:contain;object-position:center}
+.shot-b:hover img{transform:scale(1.03)}
+.shot-b::after{content:"⤢";position:absolute;right:10px;bottom:10px;width:34px;height:34px;display:grid;place-items:center;background:var(--k);color:#fff;font-size:1rem}
+.shot figcaption{padding-top:18px}
+.shot-tag{display:block;font:800 .66rem var(--b);letter-spacing:.14em;text-transform:uppercase;color:var(--r);margin-bottom:6px}
+.shot h3{font:800 1.12rem/1.15 var(--d);letter-spacing:-.02em;margin:0 0 8px}
+.shot p{margin:0 0 10px;font-size:.92rem;color:#444}
+.shot .lk a{font-size:.72rem}
+dialog.shot-dlg{width:min(1240px,95vw);padding:14px;background:#0c0c0c}
+.shot-dlg img{display:block;width:100%;max-height:74vh;object-fit:contain;background:#111}
+.shot-dlg figcaption{padding:14px 4px 2px}.shot-dlg h3{font-size:1.2rem;padding-right:50px}
+.shot-dlg p{margin:4px 0 0;color:#bbb;font-size:.9rem}
+.shot-dlg .x{background:#0c0c0cd0;z-index:2}
+/* AHORA MISMO */
+.now{background:var(--r);color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.now-kanji{position:absolute;right:-2%;top:50%;transform:translateY(-50%);font:900 clamp(16rem,38vw,34rem)/1 "Noto Serif JP",serif;color:transparent;-webkit-text-stroke:2px #ffffff2e;pointer-events:none;user-select:none}
+.now-in,.stats{position:relative;z-index:1}
+.now-k{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:800 .72rem var(--b);letter-spacing:.2em;text-transform:uppercase}
+.now-dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #fff8;animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px #fff0}100%{box-shadow:0 0 0 0 #fff0}}
+.now-h{font:900 clamp(1.9rem,4.6vw,3.6rem)/1 var(--d);letter-spacing:-.04em;text-transform:uppercase;margin:0 0 20px}
+.now-p{font-size:clamp(1rem,1.6vw,1.2rem);max-width:30em;margin:0 0 18px}
+.now-l{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:8px}
+.now-l li{display:flex;gap:10px;align-items:baseline}.now-l li::before{content:"▸";font-size:.8em}
+.now-cta{display:flex;flex-wrap:wrap;gap:14px}
+.nbtn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;background:#fff;color:var(--k);font:800 .8rem var(--d);text-decoration:none;box-shadow:6px 6px 0 var(--k);transition:transform .2s,box-shadow .2s}
+.nbtn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--k)}
+.nbtn.o{background:none;color:#fff;border:2px solid #fff;box-shadow:none}.nbtn.o:hover{background:#fff;color:var(--r)}
+.stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border-top:2px solid #fff;border-left:2px solid #fff}
+.stats li{padding:clamp(18px,2.6vw,30px);border-right:2px solid #fff;border-bottom:2px solid #fff}
+.stats b{display:block;font:900 clamp(2.2rem,5.4vw,4.4rem)/1 var(--d);letter-spacing:-.05em}
+.stats span{display:block;margin-top:10px;font:600 .82rem/1.3 var(--b);text-transform:uppercase;letter-spacing:.06em}
 /* ABOUT / PROYECTOS */
 .ab{display:grid;grid-template-columns:220px 1fr;gap:clamp(24px,5vw,80px);align-items:center}
 .seal{position:relative;width:220px;aspect-ratio:1;border:3px solid var(--k);border-radius:50%;display:grid;place-items:center;background:var(--r);color:var(--w);box-shadow:16px 16px 0 var(--k);transform:rotate(-4deg);cursor:pointer;padding:0;transition:transform .25s,box-shadow .25s}
@@ -183,13 +222,6 @@ opacity:.2;z-index:0;border-radius:50%;pointer-events:none}
 .cvbtn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--k)}
 .facts b{display:block;font:800 .68rem var(--d);letter-spacing:.08em;text-transform:uppercase;color:var(--r)}
 .dt{font:900 clamp(1.4rem,3.5vw,2.4rem)/1 var(--d);letter-spacing:-.03em;text-transform:uppercase;margin:0 0 24px}
-.row{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(20px,4vw,60px);padding:36px 0;border-top:3px solid var(--k);align-items:start}
-.row h3{font:800 clamp(1.3rem,2.6vw,2rem)/1.05 var(--d);margin:0 0 6px;letter-spacing:-.03em}
-.row .sub{margin:0 0 12px;color:var(--r);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
-.vis{position:relative;aspect-ratio:16/10;overflow:hidden;display:flex;align-items:flex-end;justify-content:space-between;padding:16px;color:var(--fg,var(--k))}
-.vis b{position:relative;z-index:1;font:900 clamp(1.1rem,2.4vw,1.6rem) var(--d);overflow-wrap:anywhere}
-.vis i{position:relative;z-index:1;font:900 clamp(2rem,5vw,3.6rem)/1 "Noto Serif JP",serif;font-style:normal;writing-mode:vertical-rl;opacity:.9}
-.vis span{position:absolute;left:16px;top:14px;z-index:1;font:800 .7rem var(--b);letter-spacing:.16em}
 .lk a{display:inline-block;margin:0 14px 6px 0;font-weight:800;text-transform:uppercase;font-size:.8rem;letter-spacing:.08em}
 .lk a:hover{color:var(--r)}
 .sk{background:var(--w)}
@@ -300,12 +332,15 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
   .wel{top:80px;max-width:60%}
   .orb{top:72px}
   .lab{grid-template-columns:1fr}
+  .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;margin:0 calc(-1*var(--px));padding:0 var(--px) 16px;scrollbar-width:none}
+  .shots::-webkit-scrollbar{display:none}
+  .shot{flex:0 0 82%;scroll-snap-align:center}
   .lab::before{left:-20%;top:-8%;width:140%;height:62%}
   .pc{width:min(100%,470px)}
 }
 @media (max-width:760px){
-  .tray{gap:14px 10px;padding:14px}
-  .ab,.row,.cg,.ex,.grp,.personal-grid,.cert-grid,.goal-detail{grid-template-columns:1fr}
+  .tray{gap:14px 10px;padding:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ab,.now,.cg,.ex,.grp,.personal-grid,.cert-grid,.goal-detail{grid-template-columns:1fr}
   .ab{justify-items:start}.seal{width:170px}.cert-grid{gap:0}
   .goal-carousel{grid-template-columns:1fr}.goal-arrow{display:none}
   .goal-item{flex-basis:62%}
@@ -344,7 +379,7 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
     <div><button type="button" class="seal" id="seal" data-i-al="about.seal" aria-label="Abrir datos personales"><b>BG</b><small>ベンジャミン</small></button><span class="seal-hint" data-i="about.hint">↑ Tócame</span></div>
     <div>
       <p data-i="about.p1">Soy Benjamín, aunque casi todos me conocen como VISAQ. Estudio Ingeniería Civil Informática en la Universidad San Sebastián y me interesa el desarrollo de software, el análisis de datos y la automatización de procesos.</p>
-      <p data-i="about.p2">Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y desarrollo prototipos de emprendimientos como ATLAS y JINTOKU.</p>
+      <p data-i="about.p2">Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y creé mis propios emprendimientos, ATLAS y JINTOKU.</p>
       <ul class="facts">
         <li><b data-i="about.f1">Basado en</b>Santiago, Chile</li>
         <li><b data-i="about.f2">Estudio</b><span data-i="about.f2v">Ing. Civil Informática · USS</span></li>
@@ -371,7 +406,23 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
   </div>
 </section>
 
-<section id="detail"><h2 class="dt rv" data-i="proj.detail">Detalle de proyectos</h2><div id="rows"></div></section>
+<section id="shots">
+  <h2 class="dt rv" data-i="shots.t">En acción</h2>
+  <p class="shots-intro rv" data-i="shots.intro">Capturas reales de mis repositorios. Toca una para verla en grande.</p>
+  <div class="shots" id="shotlist"></div>
+</section>
+
+<section class="now" id="now">
+  <span class="now-kanji" aria-hidden="true">今</span>
+  <div class="now-in rv">
+    <p class="now-k"><span class="now-dot" aria-hidden="true"></span><span data-i="now.k">Ahora mismo</span></p>
+    <h2 class="now-h" data-i="now.h">Busco mi práctica profesional</h2>
+    <p class="now-p" id="nowp"></p>
+    <ul class="now-l" id="nowl"></ul>
+    <div class="now-cta"><a class="nbtn" href="#contact"><span data-i="now.cta">Escríbeme</span> →</a><a class="nbtn o" data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a></div>
+  </div>
+  <ul class="stats rv" id="stats"></ul>
+</section>
 
 <section class="sk" id="skills"><h2 class="st rv" data-i="skills.t">Habilidades</h2><div id="grps"></div></section>
 
@@ -413,6 +464,11 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
 <script>
 /* ===== CONFIGURA AQUÍ ===== */
 /* goatcounter: el código de tu cuenta de GoatCounter (por ejemplo 'visaq' si tu panel es visaq.goatcounter.com). Vacío = sin estadísticas. */
+/* Ahora mismo: edita aquí tu disponibilidad y lo que estás haciendo. */
+const NOW={
+  p:{es:'Estudiante de tercer año de Ingeniería Civil Informática en Santiago, Chile. Quiero sumar experiencia real en desarrollo de software, datos o infraestructura.',en:'Third-year Computer Engineering student in Santiago, Chile. I want to gain real experience in software development, data or infrastructure.'},
+  l:[{es:'Disponibilidad inmediata para práctica profesional',en:'Available for an internship immediately'},{es:'Ayudante de Matemáticas en la USS y profesor particular',en:'Mathematics TA at USS and private tutor'},{es:'Desarrollando ATLAS, mi emprendimiento, con un equipo de cinco',en:'Building ATLAS, my startup, with a team of five'}]
+};
 const CFG={goatcounter:'visaq',email:'benjamingonzalezc3@gmail.com',github:'https://github.com/bgonzalezc',linkedin:'https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/'};
 
 /* ===== TEXTOS (ES / EN) ===== */
@@ -421,9 +477,9 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'hero.wel':'BIENVENIDO A MI MUNDO','hero.orb':'Invertir colores','hero.title':'Portafolio','hero.r1':'Ingeniería Civil Informática','hero.r2':'Software / Datos / Automatización','hero.cue':'BAJAR +',
 'about.t':'Sobre mí','about.seal':'Abrir datos personales','about.hint':'↑ Tócame',
 'about.p1':'Soy Benjamín, aunque casi todos me conocen como VISAQ. Estudio Ingeniería Civil Informática en la Universidad San Sebastián y me interesa el desarrollo de software, el análisis de datos y la automatización de procesos.',
-'about.p2':'Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y desarrollo prototipos de emprendimientos como ATLAS y JINTOKU.',
+'about.p2':'Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y creé mis propios emprendimientos, ATLAS y JINTOKU.',
 'about.f1':'Basado en','about.f2':'Estudio','about.f2v':'Ing. Civil Informática · USS','about.f3':'Busco','about.f3v':'Práctica profesional',
-'proj.t':'Proyectos','proj.hint':'Toca una memoria o arrástrala hasta el computador para leer el proyecto.','pc.screen':'Pantalla del computador','pc.tray':'Memorias de proyectos','pc.insert':'Leer en el computador:','pc.eject':'Expulsar memoria','pc.ejectT':'EXPULSAR','pc.idle':'INSERTE UNA MEMORIA','pc.drop':'▼ SUELTA PARA LEER','pc.read':'leyendo','pc.ok':'listo','proj.detail':'Detalle de proyectos','proj.contrib':'Mi contribución:','proj.work':'作品',
+'proj.t':'Proyectos','proj.hint':'Toca una memoria o arrástrala hasta el computador para leer el proyecto.','pc.screen':'Pantalla del computador','pc.tray':'Memorias de proyectos','pc.insert':'Leer en el computador:','pc.eject':'Expulsar memoria','pc.ejectT':'EXPULSAR','pc.idle':'INSERTE UNA MEMORIA','pc.drop':'▼ SUELTA PARA LEER','pc.read':'leyendo','pc.ok':'listo','shots.t':'En acción','shots.intro':'Capturas reales de mis repositorios. Toca una para verla en grande.','shots.open':'Ampliar captura:','now.k':'Ahora mismo','now.h':'Busco mi práctica profesional','now.cta':'Escríbeme','now.s1':'estudiantes en mis ayudantías y clases','now.s2':'proyectos en este portafolio','now.s3':'pruebas automatizadas en el simulador de procesos','now.s4':'credenciales verificadas en Credly','proj.contrib':'Mi contribución:','proj.work':'作品',
 'skills.t':'Habilidades',
 'goals.t':'Logros y metas','goals.intro':'En Japón, al proponerse una meta se pinta un ojo del Daruma; cuando se cumple, se pinta el otro. Así llevo la cuenta de mis propósitos.','goals.prev':'Anterior','goals.next':'Siguiente','goals.track':'Galería de logros y metas','goals.pos':'Posición en la galería','goals.go':'Ir a',
 'st.pending':'Pendiente','st.in-progress':'En progreso','st.completed':'Cumplido',
@@ -437,9 +493,9 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'hero.wel':'WELCOME TO MY WORLD','hero.orb':'Invert colors','hero.title':'Portfolio','hero.r1':'Computer Engineering','hero.r2':'Software / Data / Automation','hero.cue':'SCROLL +',
 'about.t':'About me','about.seal':'Open personal details','about.hint':'↑ Tap me',
 'about.p1':'I’m Benjamín, though almost everyone knows me as VISAQ. I study Computer Engineering (Ingeniería Civil Informática) at Universidad San Sebastián in Chile, and I’m into software development, data analysis and process automation.',
-'about.p2':'I’m driven by building technology that solves real problems, combining analytical thinking, programming and continuous learning. Besides studying, I work as a Mathematics teaching assistant and build startup prototypes like ATLAS and JINTOKU.',
+'about.p2':'I’m driven by building technology that solves real problems, combining analytical thinking, programming and continuous learning. Besides studying, I work as a Mathematics teaching assistant and I founded my own startups, ATLAS and JINTOKU.',
 'about.f1':'Based in','about.f2':'Studying','about.f2v':'Computer Engineering · USS','about.f3':'Looking for','about.f3v':'Internship',
-'proj.t':'Projects','proj.hint':'Tap a memory card or drag it into the computer to read the project.','pc.screen':'Computer screen','pc.tray':'Project memory cards','pc.insert':'Read on the computer:','pc.eject':'Eject memory card','pc.ejectT':'EJECT','pc.idle':'INSERT A MEMORY CARD','pc.drop':'▼ DROP TO READ','pc.read':'reading','pc.ok':'done','proj.detail':'Project details','proj.contrib':'My contribution:','proj.work':'作品',
+'proj.t':'Projects','proj.hint':'Tap a memory card or drag it into the computer to read the project.','pc.screen':'Computer screen','pc.tray':'Project memory cards','pc.insert':'Read on the computer:','pc.eject':'Eject memory card','pc.ejectT':'EJECT','pc.idle':'INSERT A MEMORY CARD','pc.drop':'▼ DROP TO READ','pc.read':'reading','pc.ok':'done','shots.t':'In action','shots.intro':'Real screenshots from my repositories. Tap one to see it full size.','shots.open':'Enlarge screenshot:','now.k':'Right now','now.h':'Looking for my internship','now.cta':'Get in touch','now.s1':'students in my tutoring and TA sessions','now.s2':'projects in this portfolio','now.s3':'automated tests in the process scheduler','now.s4':'verified credentials on Credly','proj.contrib':'My contribution:','proj.work':'作品',
 'skills.t':'Skills',
 'goals.t':'Goals & milestones','goals.intro':'In Japan, when you set a goal you paint one eye of a Daruma doll; when you achieve it, you paint the other. This is how I keep track of mine.','goals.prev':'Previous','goals.next':'Next','goals.track':'Goals and milestones gallery','goals.pos':'Gallery position','goals.go':'Go to',
 'st.pending':'Pending','st.in-progress':'In progress','st.completed':'Achieved',
@@ -451,15 +507,15 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'p.title':'Meet VISAQ','p.sub':'Benjamín González · 22 years old','p.h1':'About me','p.t1':'Nobody actually calls me Benjamín: almost everyone calls me <strong>VISAQ</strong>. I love music and I’m a big anime fan.','p.h2':'My family','p.t2':'I love my family deeply.','p.h3':'Katalina','p.t3':'I have a girlfriend named Katalina, and she’s part of every dream I have :3','p.h4':'My dream','p.t4':'To keep learning, build something great and leave a meaningful mark on the world. I also dream of visiting Japan.','p.song':'Listen to “Nights” — Frank Ocean ↗'}
 };
 /* Traducciones de etiquetas cortas (tecnologías y habilidades) */
-const TT={'Desarrollo web':'Web development','Sistemas operativos':'Operating systems','Algoritmos':'Algorithms','Colas':'Queues','Pruebas':'Testing','Series temporales':'Time series','Pronósticos':'Forecasting','Modelamiento':'Data modeling','Integridad':'Referential integrity','Virtualización':'Virtualization','Terminal':'Command line','Sistemas':'Systems','Redes':'Networking','Educación':'Education','Planificación':'Planning','Diseño de materiales':'Material design','Contenido':'Content','Modelo de negocio':'Business model','Integración':'Integration','Programación':'Programming','Desarrollo de software':'Software development','Datos y análisis':'Data & analysis','Infraestructura y sistemas':'Infrastructure & systems','Automatización':'Automation','Integración de servicios':'Service integration','Análisis estadístico':'Statistical analysis','Modelamiento de datos':'Data modeling','Redes informáticas':'Computer networks','Integración de APIs':'API integration','Automatización de procesos':'Process automation','Liderazgo':'Leadership','Comunicación efectiva':'Effective communication','Trabajo en equipo':'Teamwork','Enseñanza':'Teaching','Habilidades personales':'Soft skills','Programador de tareas':'Task Scheduler','ANOVA y regresiones':'ANOVA & regression','Adaptabilidad':'Adaptability','Pensamiento analítico':'Analytical thinking','Idiomas':'Languages','Español (nativo)':'Spanish (native)','Inglés (intermedio)':'English (intermediate)','Electrónica':'Electronics','Trabajo en equipo':'Teamwork'};
+const TT={'Modelo estrella':'Star schema','Desarrollo web':'Web development','Sistemas operativos':'Operating systems','Algoritmos':'Algorithms','Colas':'Queues','Pruebas':'Testing','Series temporales':'Time series','Pronósticos':'Forecasting','Modelamiento':'Data modeling','Integridad':'Referential integrity','Virtualización':'Virtualization','Terminal':'Command line','Sistemas':'Systems','Redes':'Networking','Educación':'Education','Planificación':'Planning','Diseño de materiales':'Material design','Contenido':'Content','Modelo de negocio':'Business model','Integración':'Integration','Programación':'Programming','Desarrollo de software':'Software development','Datos y análisis':'Data & analysis','Infraestructura y sistemas':'Infrastructure & systems','Automatización':'Automation','Integración de servicios':'Service integration','Análisis estadístico':'Statistical analysis','Modelamiento de datos':'Data modeling','Redes informáticas':'Computer networks','Integración de APIs':'API integration','Automatización de procesos':'Process automation','Liderazgo':'Leadership','Comunicación efectiva':'Effective communication','Trabajo en equipo':'Teamwork','Enseñanza':'Teaching','Habilidades personales':'Soft skills','Programador de tareas':'Task Scheduler','ANOVA y regresiones':'ANOVA & regression','Adaptabilidad':'Adaptability','Pensamiento analítico':'Analytical thinking','Idiomas':'Languages','Español (nativo)':'Spanish (native)','Inglés (intermedio)':'English (intermediate)','Electrónica':'Electronics','Trabajo en equipo':'Teamwork'};
 
 /* ===== PROYECTOS =====  p:1 = aparece en el detalle. r = tu contribución (vacío = no se muestra). */
 const D=[
-{b:'ATLAS',k:'起点',p:1,n:{es:'ATLAS',en:'ATLAS'},t:{es:'Emprendimiento tecnológico · Prototipo',en:'Tech startup · Prototype'},
- d:{es:'ATLAS es un prototipo, aún no público, de una plataforma que busca conectar distintos actores del ecosistema comercial y facilitar las relaciones entre negocios y compradores. Aborda la dificultad de hacer visibles las oportunidades comerciales y centraliza el descubrimiento de productos y emprendimientos en una experiencia digital orientada al marketplace y la monetización.',en:'ATLAS is a prototype, not yet public, of a platform that connects different players in the commercial ecosystem and makes it easier for businesses and buyers to find each other. It tackles the problem of making commercial opportunities visible, bringing product and small-business discovery together in a marketplace-oriented digital experience.'},
- tech:['Supabase','GitHub','Vercel','Desarrollo web','APIs'],
- r:{es:'Participo en el desarrollo del producto digital dentro de un equipo de cinco integrantes, colaborando en la construcción tecnológica de la plataforma, la integración de servicios y la evolución de la experiencia de usuario.',en:'I’m part of a five-person team building the digital product, working on the platform’s technical development, service integration and the evolution of its user experience.'},
- l:[]},
+{b:'ATLAS',k:'起点',p:1,n:{es:'ATLAS',en:'ATLAS'},t:{es:'Emprendimiento tecnológico · Beta abierta (prototipo)',en:'Tech startup · Open beta (prototype)'},
+ d:{es:'ATLAS es una aplicación web, hoy en beta abierta como prototipo, que busca conectar distintos actores del ecosistema comercial y facilitar las relaciones entre negocios y compradores. Aborda la dificultad de hacer visibles las oportunidades comerciales y centraliza el descubrimiento de productos y emprendimientos en una experiencia digital orientada al marketplace y la monetización.',en:'ATLAS is a web app, now in open beta as a prototype, that connects different players in the commercial ecosystem and makes it easier for businesses and buyers to find each other. It tackles the problem of making commercial opportunities visible, bringing product and small-business discovery together in a marketplace-oriented digital experience.'},
+ tech:['Next.js','React','TypeScript','Supabase','Leaflet','Vercel'],
+ r:{es:'Creé ATLAS y lo sigo desarrollando junto a un equipo de cinco integrantes, trabajando en la construcción tecnológica de la plataforma, la integración de servicios y la experiencia de usuario.',en:'I created ATLAS and keep developing it with a five-person team, working on the platform’s technical build, service integration and user experience.'},
+ l:[[{es:'Abrir ATLAS',en:'Open ATLAS'},'https://somosatlas.vercel.app/']]},
 {b:'PROCESS PLANNER',k:'解析',p:1,n:{es:'Simulador de planificación de procesos',en:'CPU scheduling simulator'},t:{es:'Sistemas operativos · Python',en:'Operating systems · Python'},
  d:{es:'Proyecto académico que implementa desde cero un simulador de planificación de procesos de corto plazo. Modela estados de ejecución, colas, CPU, bloqueo por E/S y los algoritmos FIFO, SJF, SRTF, Round Robin y prioridades, mostrando trazas, diagrama de Gantt y métricas de retorno, respuesta y espera.',en:'Academic project that implements a short-term process scheduling simulator from scratch. It models execution states, queues, CPU, I/O blocking and the FIFO, SJF, SRTF, Round Robin and priority algorithms, showing traces, a Gantt chart and turnaround, response and waiting-time metrics.'},
  tech:['Python','Sistemas operativos','Algoritmos','Colas','Pruebas'],
@@ -469,6 +525,14 @@ const D=[
  d:{es:'Proyecto académico de análisis y pronóstico de la serie temporal de un embalse. Se trabajó con 88 observaciones de entrenamiento y 12 de prueba, aplicando prueba ADF, diferenciación de orden 2 y comparación de modelos hasta seleccionar un ARIMA(0,2,3) con AIC 228,64 y Ljung-Box p = 0,1223.',en:'Academic project analysing and forecasting a reservoir’s time series. Using 88 training and 12 test observations, it applied the ADF test, second-order differencing and model comparison to select an ARIMA(0,2,3) with AIC 228.64 and Ljung-Box p = 0.1223.'},
  tech:['R','Series temporales','ADF','ARIMA','Pronósticos'],
  r:{es:'Desarrollé el flujo de análisis exploratorio, evaluación de estacionariedad, diferenciación, selección del modelo y revisión de residuos para presentar pronósticos basados en evidencia estadística.',en:'I developed the workflow for exploratory analysis, stationarity testing, differencing, model selection and residual diagnostics to deliver evidence-based forecasts.'},l:[]},
+{b:'CREDIT RISK',k:'審査',n:{es:'Riesgo de morosidad en tarjetas de crédito',en:'Credit card default risk'},t:{es:'Ciencia de datos · Machine learning',en:'Data science · Machine learning'},
+ d:{es:'Proyecto grupal de Introducción a la Ciencia de Datos con metodología CRISP-DM sobre 30.000 clientes reales (UCI, Default of Credit Card Clients). Un Random Forest con umbral 0,44 prioriza clientes para una campaña preventiva: en la prueba reservada logra recall 0,691 y ROC-AUC 0,784. Incluye un dashboard interactivo en Streamlit y Plotly.',en:'Group project for Introduction to Data Science, following CRISP-DM on 30,000 real customers (UCI, Default of Credit Card Clients). A Random Forest with a 0.44 threshold prioritises customers for a preventive campaign: on the held-out test set it reaches 0.691 recall and 0.784 ROC-AUC. Includes an interactive Streamlit and Plotly dashboard.'},
+ tech:['Python','pandas','scikit-learn','Random Forest','Streamlit','Plotly','CRISP-DM'],r:null,
+ l:[[{es:'Ver repositorio',en:'View repository'},'https://github.com/bgonzalezc/solemne3-icd-grupo01'],[{es:'Abrir dashboard',en:'Open dashboard'},'https://grupo01.streamlit.app/']]},
+{b:'LOGISTICS ETL',k:'物流',n:{es:'ETL y análisis logístico',en:'Logistics ETL & analysis'},t:{es:'Datos · ETL · Estadística',en:'Data · ETL · Statistics'},
+ d:{es:'Notebook en Google Colab que limpia tres fuentes con formatos distintos (600.000 filas, 100.000 duplicadas), construye un modelo estrella para Power BI y analiza 500.000 envíos con pruebas z, chi-cuadrado, Mann-Whitney, Spearman y regresión log-log. Cada hallazgo se calcula desde los datos.',en:'Google Colab notebook that cleans three sources in different formats (600,000 rows, 100,000 duplicates), builds a star schema for Power BI and analyses 500,000 shipments with z-tests, chi-square, Mann-Whitney, Spearman and log-log regression. Every finding is computed from the data.'},
+ tech:['Python','pandas','ETL','Modelo estrella','SciPy','statsmodels','Power BI'],r:null,
+ l:[[{es:'Ver notebook',en:'View notebook'},'https://github.com/bgonzalezc/gaa1104-eft-logistica']]},
 {b:'SQL DATABASE',k:'設計',p:1,n:{es:'Base de datos CVTM',en:'CVTM database'},t:{es:'Modelamiento relacional · MySQL',en:'Relational modeling · MySQL'},
  d:{es:'Proyecto académico grupal para diseñar la base de datos relacional de un centro veterinario y tienda de mascotas. El modelo integra clientes, mascotas, citas, veterinarios, fichas médicas, productos, inventario y ventas, con integridad referencial y pruebas de restricciones.',en:'Group academic project designing the relational database for a veterinary clinic and pet shop. The model covers clients, pets, appointments, vets, medical records, products, inventory and sales, with referential integrity and constraint tests.'},
  tech:['SQL','MySQL 8','Modelamiento','JOIN','Integridad'],
@@ -483,10 +547,11 @@ const D=[
  d:{es:'Proyecto académico grupal con Linux Mint Cinnamon y máquinas virtuales. Se practicó configuración de sistemas, administración básica, permisos, terminal, servicios y operación de entornos aislados para comprender mejor el funcionamiento de sistemas y redes.',en:'Group academic project using Linux Mint Cinnamon and virtual machines. We practised system configuration, basic administration, permissions, the command line, services and isolated environments to better understand how systems and networks work.'},
  tech:['Linux Mint','Virtualización','Terminal','Sistemas','Redes'],
  r:{es:'Colaboré en la configuración del entorno, la experimentación técnica y la resolución de problemas dentro del trabajo grupal.',en:'I helped set up the environment, ran technical experiments and solved problems within the team.'},l:[]},
-{b:'JINTOKU',k:'教育',p:1,n:{es:'JINTOKU',en:'JINTOKU'},t:{es:'Emprendimiento educativo · Prototipo',en:'Education startup · Prototype'},
- d:{es:'Prototipo, aún no público, de una iniciativa educativa que facilita el acceso a materiales de preparación PAES, ensayos y ejercicios similares a los del proceso. Organiza los contenidos por ejes temáticos y apoya el estudio con recursos diseñados y reforzamientos académicos.',en:'Prototype, not yet public, of an education initiative that makes it easier to access preparation material for the PAES (Chile’s university admission test), including mock exams and practice exercises. Content is organised by subject area and backed by purpose-made resources and tutoring.'},
- tech:['Educación','Planificación','Diseño de materiales','Contenido','Modelo de negocio'],
- r:{es:'Participo en la organización de contenidos, la estructura de ejes temáticos, la elaboración de ejercicios, el diseño de materiales y la planificación de clases.',en:'I work on organising content, structuring subject areas, writing exercises, designing materials and planning classes.'},l:[]},
+{b:'JINTOKU',k:'教育',p:1,n:{es:'JINTOKU',en:'JINTOKU'},t:{es:'Emprendimiento educativo · Aplicación web',en:'Education startup · Web app'},
+ d:{es:'Iniciativa educativa para preparar la PAES. Su primera herramienta pública es el Ensayo PAES M1, una aplicación web con 210 preguntas por eje, corrección opcional, repaso de errores y un ensayo cronometrado de 65 preguntas con desglose por eje. El historial se guarda en el navegador, sin cuentas ni servidor.',en:'Education initiative to prepare for the PAES (Chile’s university admission test). Its first public tool is the PAES M1 practice test, a web app with 210 questions by topic, optional checking, error review and a timed 65-question mock exam with a per-topic breakdown. History is saved in the browser, with no accounts or server.'},
+ tech:['HTML','CSS','JavaScript','KaTeX','localStorage','Diseño de materiales'],
+ r:{es:'Creé JINTOKU y desarrollé la aplicación del Ensayo PAES M1: el banco de preguntas, la práctica por eje, el ensayo cronometrado y el historial. También organizo los contenidos, los ejercicios y los materiales.',en:'I created JINTOKU and built the PAES M1 practice app: the question bank, practice by topic, the timed mock exam and the history. I also organise the content, exercises and materials.'},
+ l:[[{es:'Abrir Ensayo PAES M1',en:'Open PAES M1 test'},'https://bgonzalezc.github.io/ensayo-paes/'],[{es:'Ver repositorio',en:'View repository'},'https://github.com/bgonzalezc/ensayo-paes']]},
 {b:'AUTO EV',k:'動力',p:1,n:{es:'Auto eléctrico autónomo',en:'Autonomous electric car'},t:{es:'Proyecto universitario · Electrónica',en:'University project · Electronics'},
  d:{es:'Diseño y construcción en equipo de un vehículo eléctrico autónomo, capaz de desplazarse solo mediante un sistema de guía programado. Proyecto integrador de electrónica, programación y trabajo en equipo.',en:'Team design and build of an autonomous electric vehicle that drives itself using a programmed guidance system. An integrative project combining electronics, programming and teamwork.'},
  tech:['Electrónica','Programación','Trabajo en equipo'],r:null,l:[]},
@@ -527,7 +592,7 @@ const CERTS=[
 const GOALS=[
 {id:'practica-profesional',kanji:'志',category:{es:'Profesional',en:'Career'},name:{es:'Prepararme para postular a una práctica profesional',en:'Get ready to apply for an internship'},status:'in-progress',description:{es:'Fortalecer mi experiencia y mi portafolio.',en:'Strengthen my experience and portfolio.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'red',eyeStyle:'ink'},
 {id:'ingenieria-civil-informatica',kanji:'学',category:{es:'Académico',en:'Academic'},name:{es:'Terminar Ingeniería Civil Informática',en:'Graduate in Computer Engineering'},status:'in-progress',description:{es:'Completar satisfactoriamente mi formación universitaria.',en:'Successfully complete my university degree.'},startDate:'2024',targetDate:null,completionDate:null,notes:null,color:'blue',eyeStyle:'ink'},
-{id:'atlas',kanji:'創',category:{es:'Emprendimiento',en:'Entrepreneurship'},name:{es:'Contribuir al desarrollo de ATLAS',en:'Help build ATLAS'},status:'in-progress',description:{es:'Seguir desarrollando proyectos tecnológicos con mi equipo.',en:'Keep building tech projects with my team.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'green',eyeStyle:'ink'},
+{id:'atlas',kanji:'創',category:{es:'Emprendimiento',en:'Entrepreneurship'},name:{es:'Seguir desarrollando ATLAS',en:'Keep building ATLAS'},status:'in-progress',description:{es:'Seguir desarrollando mi emprendimiento junto a mi equipo.',en:'Keep building my startup together with my team.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'green',eyeStyle:'ink'},
 {id:'ccna',kanji:'網',category:{es:'Certificación',en:'Certification'},name:{es:'Completar Cisco CCNA 1 y 2',en:'Complete Cisco CCNA 1 & 2'},status:'completed',description:{es:'Formación en redes de Cisco Networking Academy.',en:'Networking training from Cisco Networking Academy.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'gold',eyeStyle:'ink'},
 {id:'ibm-data',kanji:'析',category:{es:'Certificación',en:'Certification'},name:{es:'Completar IBM Data Analysis',en:'Complete IBM Data Analysis'},status:'completed',description:{es:'Formación en análisis de datos de IBM.',en:'Data analysis training from IBM.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'black',eyeStyle:'gold'},
 {id:'ayudantia',kanji:'教',category:{es:'Docencia',en:'Teaching'},name:{es:'Ser ayudante de Matemáticas',en:'Become a Mathematics teaching assistant'},status:'completed',description:{es:'Apoyar a estudiantes de varias carreras en la Universidad San Sebastián.',en:'Support students from several degree programmes at Universidad San Sebastián.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'red',eyeStyle:'ink'},
@@ -552,9 +617,39 @@ const rvc=()=>firstRender?' rv':'';
 $('#cm').textContent=CFG.email;$('#cm').href='mailto:'+CFG.email;$('#cg').href=CFG.github;$('#cl').href=CFG.linkedin;
 $('#yr').textContent=new Date().getFullYear();
 const COL=['f0','f1','f2','f3','f4','f5'];
-function renderRows(){
-  $('#rows').innerHTML=D.map((x,i)=>x.p?'<article class="row'+rvc()+'"><div class="vis '+COL[i%6]+'"><span>0'+(i+1)+'</span><b>'+x.b+'</b><i aria-hidden="true">'+x.k+'</i></div><div><h3>'+esc(L(x.n))+'</h3><p class="sub">'+esc(L(x.t))+'</p><p>'+esc(L(x.d))+'</p>'+(x.r?'<p><strong>'+t('proj.contrib')+'</strong> '+esc(L(x.r))+'</p>':'')+tg(x.tech)+lks(x.l)+'</div></article>':'').join('');
+/* Galería "En acción": b = proyecto de D al que pertenece la captura. */
+const SHOTS=[
+ {b:'ATLAS',img:'atlas-inicio.webp',w:1440,h:900,t:{es:'Página de inicio de ATLAS',en:'ATLAS landing page'},d:{es:'Portada animada de somosatlas.vercel.app con la propuesta para comercios de barrio.',en:'Animated landing page of somosatlas.vercel.app with the pitch for neighbourhood shops.'}},
+ {b:'ATLAS',img:'atlas-explorar.webp',w:1440,h:625,t:{es:'Explorar y reservar',en:'Browse and reserve'},d:{es:'Vista del comprador: menú de reservas, comercios, guardados y pedidos, con una reserva de práctica guiada.',en:'Buyer view: reservations, shops, saved items and orders, with a guided practice reservation.'}},
+ {b:'PROCESS PLANNER',img:'planificador-gantt.webp',w:1600,h:1000,t:{es:'Gantt y comparación de algoritmos',en:'Gantt chart and algorithm comparison'},d:{es:'Salida real del simulador para el caso base de 10 procesos con SRTF, y las 82 pruebas pasando.',en:'Real simulator output for the 10-process base case with SRTF, plus the 82 tests passing.'}},
+ {b:'CREDIT RISK',img:'riesgo-credito-dashboard.webp',w:1440,h:1240,t:{es:'Dashboard de riesgo crediticio',en:'Credit risk dashboard'},d:{es:'Dashboard en Streamlit ejecutado en local: métricas del modelo, matriz de confusión y curva de recall y precisión según el umbral.',en:'Streamlit dashboard running locally: model metrics, confusion matrix and the recall/precision curve by threshold.'}},
+ {b:'JINTOKU',img:'jintoku-ensayo-paes.webp',w:1366,h:900,t:{es:'Ensayo PAES M1',en:'PAES M1 practice test'},d:{es:'Práctica por eje con banco de preguntas con fórmulas, mapa de preguntas, historial de intentos y corrección opcional.',en:'Practice by topic with a question bank with formulas, question map, attempt history and optional checking.'}},
+ {b:'LOGISTICS ETL',img:'eft-logistica.webp',w:1640,h:1140,t:{es:'Análisis de 500.000 envíos',en:'Analysis of 500,000 shipments'},d:{es:'Gráficos generados en el notebook: estado de los envíos, retrasos por mes y Pareto de motivos de incidencia.',en:'Charts generated in the notebook: shipment status, monthly delays and a Pareto chart of incident causes.'}},
+ {b:'IMMICH HOMELAB',img:'immich-dashboard.webp',w:1366,h:900,t:{es:'Panel de monitorización',en:'Monitoring panel'},d:{es:'Panel web del homelab con biblioteca, servicios y almacenamiento. Captura con datos de ejemplo.',en:'Homelab web panel with library, services and storage. Screenshot with sample data.'}},
+ {b:'SQL DATABASE',img:'cvtm-modelo.webp',w:1600,h:1162,t:{es:'Modelo relacional',en:'Relational model'},d:{es:'Diagrama pata de gallo de las 14 tablas del centro veterinario, con claves y cardinalidades.',en:'Crow’s foot diagram of the veterinary clinic’s 14 tables, with keys and cardinalities.'}}
+];
+const shotProj=s=>D.findIndex(x=>x.b===s.b);
+function renderShots(){
+  $('#shotlist').innerHTML=SHOTS.map((s,i)=>{const pi=shotProj(s),x=D[pi],link=s.l||(x.l[0]&&x.l[0][1]);
+    return '<figure class="shot'+rvc()+'"><button class="shot-b'+(s.c?' c':'')+'" type="button" data-shot="'+i+'" aria-label="'+esc(t('shots.open')+' '+L(s.t))+'"><img src="assets/shots/'+s.img+'" width="'+s.w+'" height="'+s.h+'" loading="lazy" decoding="async" alt="'+esc(L(s.t)+' · '+L(x.n))+'"></button>'+
+    '<figcaption><span class="shot-tag">MEM '+String(pi+1).padStart(2,'0')+' · '+esc(L(x.n))+'</span><h3>'+esc(L(s.t))+'</h3><p>'+esc(L(s.d))+'</p>'+(link?'<p class="lk"><a href="'+link+'" target="_blank" rel="noopener">'+esc(link.includes('github.com')?(lang==='es'?'Ver repositorio':'View repository'):(lang==='es'?'Abrir':'Open'))+' ↗</a></p>':'')+'</figcaption></figure>'}).join('');
 }
+$('#shotlist').addEventListener('click',e=>{
+  const b=e.target.closest('[data-shot]');if(!b)return;const s=SHOTS[+b.dataset.shot],x=D[shotProj(s)];
+  dlg.className='shot-dlg';
+  dlg.innerHTML='<button class="x" type="button" aria-label="'+t('close')+'">✕</button><figure style="margin:0"><img src="assets/shots/'+s.img+'" alt="'+esc(L(s.t))+'"><figcaption><h3 id="dlg-title">'+esc(L(s.t))+'</h3><p>'+esc(L(x.n))+' — '+esc(L(s.d))+'</p></figcaption></figure>';
+  dlg.showModal();
+});
+function renderNow(){
+  $('#nowp').textContent=L(NOW.p);
+  $('#nowl').innerHTML=NOW.l.map(x=>'<li>'+esc(L(x))+'</li>').join('');
+  const st=[[100,'+','now.s1'],[D.length,'','now.s2'],[82,'','now.s3'],[CERTS.filter(c=>c.u).length,'','now.s4']];
+  $('#stats').innerHTML=st.map(x=>'<li><b data-n="'+x[0]+'" data-s="'+x[1]+'">'+(statsDone||reduce?x[0]+x[1]:'0'+x[1])+'</b><span>'+t(x[2])+'</span></li>').join('');
+}
+let statsDone=false;
+new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();statsDone=true;if(reduce)return;
+  const t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/1200),e=1-Math.pow(1-k,3);
+    $$('#stats b').forEach(b=>b.textContent=Math.round(+b.dataset.n*e)+b.dataset.s);if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.4}).observe($('#stats'));
 function renderSkills(){
   $('#grps').innerHTML=Object.keys(SK).map(k=>'<div class="grp'+rvc()+'"><h3>'+esc(term(k))+'</h3>'+tg(SK[k],'l')+'</div>').join('');
 }
@@ -835,7 +930,7 @@ function applyLang(){
   $$('[data-cv]').forEach(a=>{a.href='cv/CV_Benjamin_Gonzalez_'+lang.toUpperCase()+'.pdf';a.dataset.goatcounterClick='descarga-cv-'+lang});
   const lb=$('#lang');lb.textContent=t('lang.btn');lb.setAttribute('aria-label',t('lang.al'));
   menu.textContent=t(nav.classList.contains('open')?'nav.close':'nav.menu');
-  renderRows();renderSkills();renderExp();renderGoals();renderPC();
+  renderShots();renderNow();renderSkills();renderExp();renderGoals();renderPC();
   if(dlg.open)dlg.close();if(goalDialog.open)goalDialog.close();
 }
 $('#lang').addEventListener('click',()=>{lang=lang==='es'?'en':'es';store.set('lang',lang);applyLang()});
@@ -846,8 +941,8 @@ firstRender=false;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
 $$('.rv').forEach(x=>io.observe(x));
 const links=$$('#links a');
-const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id==='detail'?'projects':e.target.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
-['about','projects','detail','skills','goals','experience','contact'].forEach(id=>so.observe(document.getElementById(id)));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id==='shots'?'projects':e.target.id==='now'?'projects':e.target.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['about','projects','shots','now','skills','goals','experience','contact'].forEach(id=>so.observe(document.getElementById(id)));
 
 /* ===== FORMULARIO =====
    Envía el mensaje con FormSubmit (formsubmit.co), sin servidor propio.
