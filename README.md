@@ -9,11 +9,11 @@ Portafolio personal de **Benjamín González (VISAQ)**, estudiante de Ingenierí
 ## Características
 
 - **Bilingüe (ES / EN):** botón en el menú para cambiar de idioma. La elección se guarda en el navegador, y la primera visita usa el idioma del navegador.
-- **Memorias de proyectos:** cada proyecto es una tarjeta SD. Se arrastra (o se toca) hasta un computador retro, que la "lee" y muestra en su pantalla la descripción, la contribución, las tecnologías y los enlaces. En celular basta con tocarla, o mantenerla presionada para arrastrarla. Funciona con teclado (Enter para insertar, Esc para expulsar).
+- **Ruleta 3D de proyectos:** tarjetas con estilo *omamori* que se arrastran, se giran con las flechas o con el teclado, y abren el detalle de cada proyecto.
 - **En acción:** galería con capturas reales de los repositorios (`assets/shots/`), que se amplían al tocarlas.
 - **Ahora mismo:** franja con la disponibilidad para práctica, lo que estoy haciendo y cifras animadas.
 - **Logros y metas con Daruma:** cada meta es un Daruma ilustrado en SVG. Un ojo pintado indica que la meta está en progreso y los dos ojos, que está cumplida.
-- **Diseño adaptable:** menú a pantalla completa en celular; el computador y las memorias se apilan en pantallas pequeñas.
+- **Diseño adaptable:** menú a pantalla completa en celular; ruleta ajustada a pantallas pequeñas.
 - **Accesibilidad:** navegación por teclado, enlace para saltar al contenido, textos alternativos y respeto por la opción de *reducir movimiento* del sistema.
 - **Rendimiento:** un solo archivo HTML sin dependencias ni proceso de compilación.
 - **SEO:** metadatos Open Graph y Twitter, imagen para compartir en redes, datos estructurados (schema.org), `sitemap.xml` y `robots.txt`.
@@ -52,7 +52,7 @@ Todo el contenido está en el `<script>` de `index.html`:
 | --- | --- |
 | Correo, GitHub y LinkedIn | `CFG` |
 | Textos fijos de la página (ES / EN) | `T` |
-| Proyectos (memorias SD) | `D` |
+| Proyectos (ruleta de omamoris) | `D` |
 | Capturas de "En acción" | `SHOTS` (imágenes en `assets/shots/`; `b` = proyecto al que pertenece) |
 | Disponibilidad y "Ahora mismo" | `NOW` |
 | Habilidades | `SK` (traducciones en `TT`) |
