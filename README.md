@@ -1,6 +1,6 @@
 # Portafolio · Benjamín González
 
-Portafolio personal de **Benjamín González (VISAQ)**, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Muestra mis proyectos, habilidades, logros, experiencia y formación en desarrollo de software, análisis de datos, automatización e infraestructura.
+Portafolio personal de **Benjamín González (VISAQ)**, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Muestra mis proyectos, habilidades, logros, experiencia y formación en informática: software, datos, bases de datos, sistemas, redes y más.
 
 🔗 **Sitio:** https://bgonzalezc.github.io
 
