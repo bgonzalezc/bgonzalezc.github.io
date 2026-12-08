@@ -146,7 +146,9 @@ opacity:.2;z-index:0;border-radius:50%;pointer-events:none}
 .cert-grid .ex h3{font-size:1.1rem}
 .cert-grid .ex.in-progress{border-top-style:dashed;border-top-color:#999}
 .badge{display:inline-block;margin-top:8px;padding:2px 8px;border:1px solid currentColor;font:800 .66rem var(--b);letter-spacing:.08em;text-transform:uppercase}
-.badge.ok{color:#2a7a4d}.badge.wip{color:#8a6a1f}
+.badge.ok{color:#2a7a4d}
+.cred{display:inline-block;margin:8px 0 0 10px;font:800 .72rem var(--b);letter-spacing:.06em;text-transform:uppercase;color:var(--r);text-decoration:none;border-bottom:2px solid currentColor}.cred:hover{color:var(--k)}
+.cid{display:block;margin-top:6px;color:#888;font-size:.7rem;overflow-wrap:anywhere}.badge.wip{color:#8a6a1f}
 
 /* LOGROS & OBJETIVOS (Daruma) */
 .goals{background:#fbf7f0;overflow:hidden}
@@ -353,7 +355,7 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'goals.t':'Logros y metas','goals.intro':'En Japón, al proponerse una meta se pinta un ojo del Daruma; cuando se cumple, se pinta el otro. Así llevo la cuenta de mis propósitos.','goals.prev':'Anterior','goals.next':'Siguiente','goals.track':'Galería de logros y metas','goals.pos':'Posición en la galería','goals.go':'Ir a',
 'st.pending':'Pendiente','st.in-progress':'En progreso','st.completed':'Cumplido',
 'g.progress':'Progreso','g.eyes':'ojos','g.start':'Inicio','g.target':'Fecha objetivo','g.done':'Cumplido el','g.notes':'Notas','g.daruma':'Daruma de',
-'exp.t':'Experiencia','exp.certs':'Formación y certificaciones','c.done':'Completado','c.wip':'Preseleccionado',
+'exp.t':'Experiencia','exp.certs':'Formación y certificaciones','c.done':'Completado','c.view':'Ver credencial','c.wip':'Preseleccionado',
 'ct.t':'CONSTRUYAMOS<br>ALGO <em>GRANDE.</em>','ct.n':'Nombre','ct.e':'Tu correo','ct.m':'Mensaje','ct.send':'ENVIAR MENSAJE','ct.note':'Se abrirá tu aplicación de correo con el mensaje listo.','ct.subject':'Contacto desde tu portafolio: ',
 'ft.top':'Volver arriba ↑','cv.dl':'Descargar CV','close':'Cerrar','lang.btn':'EN','lang.al':'Switch to English',
 'doc.title':'Benjamín González | Desarrollo de software, datos y automatización','doc.desc':'Portafolio de Benjamín González, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Desarrollo de software, análisis de datos, automatización e infraestructura.',
@@ -369,7 +371,7 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'goals.t':'Goals & milestones','goals.intro':'In Japan, when you set a goal you paint one eye of a Daruma doll; when you achieve it, you paint the other. This is how I keep track of mine.','goals.prev':'Previous','goals.next':'Next','goals.track':'Goals and milestones gallery','goals.pos':'Gallery position','goals.go':'Go to',
 'st.pending':'Pending','st.in-progress':'In progress','st.completed':'Achieved',
 'g.progress':'Progress','g.eyes':'eyes','g.start':'Started','g.target':'Target date','g.done':'Achieved on','g.notes':'Notes','g.daruma':'Daruma for',
-'exp.t':'Experience','exp.certs':'Training & certifications','c.done':'Completed','c.wip':'Shortlisted',
+'exp.t':'Experience','exp.certs':'Training & certifications','c.done':'Completed','c.view':'View credential','c.wip':'Shortlisted',
 'ct.t':'LET’S BUILD<br>SOMETHING <em>GREAT.</em>','ct.n':'Name','ct.e':'Your email','ct.m':'Message','ct.send':'SEND MESSAGE','ct.note':'Your email app will open with the message ready to send.','ct.subject':'Contact from your portfolio: ',
 'ft.top':'Back to top ↑','cv.dl':'Download résumé','close':'Close','lang.btn':'ES','lang.al':'Cambiar a español',
 'doc.title':'Benjamín González | Software development, data & automation','doc.desc':'Portfolio of Benjamín González, Computer Engineering student at Universidad San Sebastián. Software development, data analysis, automation and infrastructure.',
@@ -438,9 +440,9 @@ const EXP=[
  d:{es:'Más de 100 estudiantes atendidos de Ingeniería, Geología, Tecnología Médica, Kinesiología y educación media, incluyendo preparación PAES. Apoyo la comprensión de contenidos, la resolución de ejercicios y el desarrollo del razonamiento lógico. Esta experiencia ha fortalecido mi comunicación, responsabilidad, organización y capacidad para explicar problemas complejos con claridad.',en:'Tutored 100+ students from Engineering, Geology, Medical Technology, Physical Therapy and high school, including PAES preparation. I help them understand course content, solve exercises and develop logical reasoning. This role has strengthened my communication, responsibility, organisation and ability to explain complex problems clearly.'}}
 ];
 const CERTS=[
-{h:'Cisco CCNA 1',o:'Cisco Networking Academy',s:'done'},
-{h:'Cisco CCNA 2',o:'Cisco Networking Academy',s:'done'},
-{h:'IBM Data Analysis',o:'IBM',s:'done'},
+{h:'Cisco CCNA 1',o:'Cisco Networking Academy',s:'done',u:'https://www.credly.com/badges/5b181112-43ad-41ed-9c9a-d85b5ff4527e',id:'bc7be8e1-8654-4b8f-a51d-95fc52ffa457'},
+{h:'Cisco CCNA 2',o:'Cisco Networking Academy',s:'done',u:'https://www.credly.com/badges/681efabb-8300-4742-9e30-c909937dc070'},
+{h:'IBM Data Analysis',o:'IBM',s:'done',u:'https://www.credly.com/badges/a12e0f2b-f9ac-4a32-8d09-05798aae630a'},
 {h:{es:'Programa "Yo Líder"',en:'"Yo Líder" Leadership Program'},o:'Universidad San Sebastián',s:'done'},
 {h:{es:'Primeros Auxilios Psicológicos',en:'Psychological First Aid'},o:'Universidad San Sebastián',s:'done'},
 {h:{es:'Comunicación Afectiva',en:'Affective Communication'},o:'Santander',s:'done'},
@@ -485,7 +487,7 @@ function renderSkills(){
 }
 function renderExp(){
   $('#exps').innerHTML=EXP.map(x=>'<div class="ex'+rvc()+'"><div><h3>'+esc(L(x.h))+'</h3><p class="when">'+esc(L(x.w))+'</p></div><p>'+esc(L(x.d))+'</p></div>').join('');
-  $('#certs').innerHTML=CERTS.map(x=>'<div class="ex'+(x.s==='wip'?' in-progress':'')+rvc()+'"><div><h3>'+esc(L(x.h))+'</h3>'+(L(x.o)?'<p class="when">'+esc(L(x.o))+'</p>':'')+'<span class="badge '+(x.s==='wip'?'wip':'ok')+'">'+t(x.s==='wip'?'c.wip':'c.done')+'</span></div></div>').join('');
+  $('#certs').innerHTML=CERTS.map(x=>'<div class="ex'+(x.s==='wip'?' in-progress':'')+rvc()+'"><div><h3>'+esc(L(x.h))+'</h3>'+(L(x.o)?'<p class="when">'+esc(L(x.o))+'</p>':'')+'<span class="badge '+(x.s==='wip'?'wip':'ok')+'">'+t(x.s==='wip'?'c.wip':'c.done')+'</span>'+(x.u?'<a class="cred" href="'+x.u+'" target="_blank" rel="noopener">'+t('c.view')+' ↗</a>':'')+(x.id?'<small class="cid">ID: '+x.id+'</small>':'')+'</div></div>').join('');
 }
 
 /* ===== DARUMA ===== */

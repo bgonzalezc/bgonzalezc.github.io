@@ -57,6 +57,7 @@ p{margin:0}
 .list li{position:relative;padding-left:3mm;margin-bottom:1.2mm}
 .list li::before{content:"";position:absolute;left:0;top:1.55mm;width:1.3mm;height:1.3mm;background:var(--r);transform:rotate(45deg)}
 .list b{font-weight:800}
+.vc{color:var(--r);font-weight:700}
 .list small{display:block;color:var(--muted);font-size:7.2pt}
 .lang{display:grid;grid-template-columns:auto 1fr;gap:.8mm 3mm;font-size:8.2pt}
 .lang b{font-weight:800}
@@ -97,7 +98,7 @@ es:{
   skills:[['Lenguajes',['Python','SQL · PL/pgSQL','R','C','JavaScript','Julia']],['Desarrollo',['Git y GitHub','APIs REST','Flask','Node.js','Supabase','Vercel']],['Datos',['MySQL','Power BI','Excel','ANOVA y regresiones','Series temporales']],['Infraestructura y redes',['Linux','Docker','WSL2','IPv4 / IPv6','OpenSSH','PowerShell']]],
   soft:['Comunicación efectiva','Liderazgo de equipos','Trabajo en equipo','Pensamiento analítico','Adaptabilidad','Autonomía'],
   langs:[['Español','Nativo',3],['Inglés','Intermedio',2]],
-  certs:[['Cisco CCNA 1 y CCNA 2','Cisco Networking Academy · redes, switching, routing y wireless'],['IBM Data Analysis','IBM'],['Programa "Yo Líder"','Universidad San Sebastián'],['Primeros Auxilios Psicológicos','Universidad San Sebastián'],['Comunicación Afectiva','Santander']],
+  certs:[['Cisco CCNA 1: Introducción a redes','Cisco Networking Academy · ID bc7be8e1-8654-4b8f-a51d-95fc52ffa457','https://www.credly.com/badges/5b181112-43ad-41ed-9c9a-d85b5ff4527e'],['Cisco CCNA 2: Switching, routing y wireless','Cisco Networking Academy','https://www.credly.com/badges/681efabb-8300-4742-9e30-c909937dc070'],['IBM Data Analysis','IBM','https://www.credly.com/badges/a12e0f2b-f9ac-4a32-8d09-05798aae630a'],['Programa "Yo Líder"','Universidad San Sebastián'],['Primeros Auxilios Psicológicos','Universidad San Sebastián'],['Comunicación Afectiva','Santander']],
   exp:[
     {t:'Profesor particular de Matemáticas y Ayudante de Cátedra',o:'Independiente · Universidad San Sebastián',d:'2024 – presente',b:['Más de 100 estudiantes atendidos de Ingeniería, Geología, Kinesiología, Tecnología Médica y educación media.','Clases de cálculo y álgebra para universitarios y preparación PAES en matemáticas.','Material didáctico personalizado según el nivel de cada estudiante.']},
     {t:'Auxiliar de aseo',o:'C&G Facility',d:'2025 – presente',b:['Trabajo en equipo con personas de distintos orígenes, responsabilidad y adaptación en un entorno dinámico.']}
@@ -112,6 +113,7 @@ es:{
     {t:'JINTOKU',s:'Educación · Contenidos',p:'Prototipo de emprendimiento educativo: ejercicios y materiales PAES organizados por ejes temáticos.',x:'Prototipo'}
   ],
   edu:{t:'Ingeniería Civil Informática',o:'Universidad San Sebastián · Santiago, Chile',d:'2024 – presente · 3.er año'},
+  vc:'Credly',
   more:'Más proyectos, código y detalles en <b>bgonzalezc.github.io</b>'
 },
 en:{
@@ -122,7 +124,7 @@ en:{
   skills:[['Languages',['Python','SQL · PL/pgSQL','R','C','JavaScript','Julia']],['Development',['Git & GitHub','REST APIs','Flask','Node.js','Supabase','Vercel']],['Data',['MySQL','Power BI','Excel','ANOVA & regression','Time series']],['Infrastructure & networking',['Linux','Docker','WSL2','IPv4 / IPv6','OpenSSH','PowerShell']]],
   soft:['Effective communication','Team leadership','Teamwork','Analytical thinking','Adaptability','Self-motivation'],
   langs:[['Spanish','Native',3],['English','Intermediate',2]],
-  certs:[['Cisco CCNA 1 & CCNA 2','Cisco Networking Academy · networking, switching, routing and wireless'],['IBM Data Analysis','IBM'],['"Yo Líder" Leadership Program','Universidad San Sebastián'],['Psychological First Aid','Universidad San Sebastián'],['Affective Communication','Santander']],
+  certs:[['Cisco CCNA 1: Introduction to Networks','Cisco Networking Academy · ID bc7be8e1-8654-4b8f-a51d-95fc52ffa457','https://www.credly.com/badges/5b181112-43ad-41ed-9c9a-d85b5ff4527e'],['Cisco CCNA 2: Switching, Routing & Wireless','Cisco Networking Academy','https://www.credly.com/badges/681efabb-8300-4742-9e30-c909937dc070'],['IBM Data Analysis','IBM','https://www.credly.com/badges/a12e0f2b-f9ac-4a32-8d09-05798aae630a'],['"Yo Líder" Leadership Program','Universidad San Sebastián'],['Psychological First Aid','Universidad San Sebastián'],['Affective Communication','Santander']],
   exp:[
     {t:'Private Mathematics Tutor & Teaching Assistant',o:'Self-employed · Universidad San Sebastián',d:'2024 – present',b:['Tutored 100+ students from Engineering, Geology, Physical Therapy, Medical Technology and high school.','Calculus and algebra support for university students and PAES (university admission test) preparation.','Designed learning materials tailored to each student’s level.']},
     {t:'Cleaning Assistant',o:'C&G Facility',d:'2025 – present',b:['Teamwork with people from diverse backgrounds, responsibility and adaptability in a fast-paced environment.']}
@@ -137,6 +139,7 @@ en:{
     {t:'JINTOKU',s:'Education · Content',p:'Education startup prototype: PAES exercises and materials organised by subject area.',x:'Prototype'}
   ],
   edu:{t:'Computer Engineering (Ingeniería Civil Informática)',o:'Universidad San Sebastián · Santiago, Chile',d:'2024 – present · 3rd year'},
+  vc:'Credly',
   more:'More projects, code and details at <b>bgonzalezc.github.io</b>'
 }};
 const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'es',c=CV[lang];
@@ -156,7 +159,7 @@ document.getElementById('cv').innerHTML=
  '<section>'+H('exp','職')+c.exp.map(e=>'<div class="item"><div class="it"><h3>'+e.t+'</h3><time>'+e.d+'</time></div><p class="org">'+e.o+'</p><ul>'+e.b.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')+'</section>'+
  '<section>'+H('proj','作')+'<div class="proj">'+c.proj.map(p=>'<div class="item"><h3>'+p.t+(p.x?'<span class="badge">'+p.x+'</span>':'')+'</h3><span class="stack">'+p.s+'</span><p>'+p.p+'</p></div>').join('')+'</div></section>'+
  '<section>'+H('edu','学')+'<div class="item"><div class="it"><h3>'+c.edu.t+'</h3><time>'+c.edu.d+'</time></div><p class="org">'+c.edu.o+'</p></div></section>'+
- '<section>'+H('certs','証')+'<ul class="list certs">'+c.certs.map(x=>'<li><b>'+x[0]+'</b><small>'+x[1]+'</small></li>').join('')+'</ul></section>'+
+ '<section>'+H('certs','証')+'<ul class="list certs">'+c.certs.map(x=>'<li><b>'+x[0]+'</b><small>'+x[1]+(x[2]?' · <a class="vc" href="'+x[2]+'">'+c.vc+' ↗</a>':'')+'</small></li>').join('')+'</ul></section>'+
  '<div class="more"><span>'+c.more+'</span><span>ポートフォリオ</span></div>'+
 '</main>';
 document.title=(lang==='en'?'Resume':'CV')+' · Benjamín González Carrasco';
