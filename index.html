@@ -119,6 +119,8 @@ opacity:.2;z-index:0;border-radius:50%;pointer-events:none}
 .seal-hint{display:block;margin-top:26px;font:700 .72rem var(--b);letter-spacing:.1em;text-transform:uppercase;color:#666}
 .ab p{font-size:clamp(1.05rem,1.8vw,1.35rem);max-width:34em;margin:0 0 .9em}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;padding:0;list-style:none;font-size:.9rem}
+.cvbtn{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:12px 20px;background:var(--r);color:#fff;font:800 .8rem var(--d);text-decoration:none;letter-spacing:.02em;box-shadow:6px 6px 0 var(--k);transition:transform .2s,box-shadow .2s}
+.cvbtn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--k)}
 .facts b{display:block;font:800 .68rem var(--d);letter-spacing:.08em;text-transform:uppercase;color:var(--r)}
 .dt{font:900 clamp(1.4rem,3.5vw,2.4rem)/1 var(--d);letter-spacing:-.03em;text-transform:uppercase;margin:0 0 24px}
 .row{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(20px,4vw,60px);padding:36px 0;border-top:3px solid var(--k);align-items:start}
@@ -276,12 +278,13 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
     <div><button type="button" class="seal" id="seal" data-i-al="about.seal" aria-label="Abrir datos personales"><b>BG</b><small>ベンジャミン</small></button><span class="seal-hint" data-i="about.hint">↑ Tócame</span></div>
     <div>
       <p data-i="about.p1">Soy Benjamín, aunque casi todos me conocen como VISAQ. Estudio Ingeniería Civil Informática en la Universidad San Sebastián y me interesa el desarrollo de software, el análisis de datos y la automatización de procesos.</p>
-      <p data-i="about.p2">Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y participo en emprendimientos como ATLAS y JINTOKU.</p>
+      <p data-i="about.p2">Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y desarrollo prototipos de emprendimientos como ATLAS y JINTOKU.</p>
       <ul class="facts">
         <li><b data-i="about.f1">Basado en</b>Santiago, Chile</li>
         <li><b data-i="about.f2">Estudio</b><span data-i="about.f2v">Ing. Civil Informática · USS</span></li>
         <li><b data-i="about.f3">Busco</b><span data-i="about.f3v">Práctica profesional</span></li>
       </ul>
+      <a class="cvbtn" data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a>
     </div>
   </div>
 </section>
@@ -321,7 +324,7 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
 </section>
 
 <section class="ct" id="contact"><h2 class="rv" data-i-html="ct.t">CONSTRUYAMOS<br>ALGO <em>GRANDE.</em></h2>
-  <div class="cg rv"><div><a id="cm" href="#"></a><a id="cg" href="#" target="_blank" rel="noopener">GitHub ↗</a><a id="cl" href="#" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <div class="cg rv"><div><a id="cm" href="#"></a><a id="cg" href="#" target="_blank" rel="noopener">GitHub ↗</a><a id="cl" href="#" target="_blank" rel="noopener">LinkedIn ↗</a><a data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a></div>
   <form id="fm"><input name="n" autocomplete="name" data-i-ph="ct.n" placeholder="Nombre" data-i-al="ct.n" aria-label="Nombre" required><input name="e" type="email" autocomplete="email" data-i-ph="ct.e" placeholder="Tu correo" data-i-al="ct.e" aria-label="Tu correo" required><textarea name="m" rows="5" data-i-ph="ct.m" placeholder="Mensaje" data-i-al="ct.m" aria-label="Mensaje" required></textarea><button data-i="ct.send">ENVIAR MENSAJE</button><p class="fnote" data-i="ct.note">Se abrirá tu aplicación de correo con el mensaje listo.</p></form></div>
 </section>
 </main>
@@ -343,7 +346,7 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'hero.wel':'BIENVENIDO A MI MUNDO','hero.orb':'Invertir colores','hero.title':'Portafolio','hero.r1':'Ingeniería Civil Informática','hero.r2':'Software / Datos / Automatización','hero.cue':'BAJAR +',
 'about.t':'Sobre mí','about.seal':'Abrir datos personales','about.hint':'↑ Tócame',
 'about.p1':'Soy Benjamín, aunque casi todos me conocen como VISAQ. Estudio Ingeniería Civil Informática en la Universidad San Sebastián y me interesa el desarrollo de software, el análisis de datos y la automatización de procesos.',
-'about.p2':'Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y participo en emprendimientos como ATLAS y JINTOKU.',
+'about.p2':'Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y desarrollo prototipos de emprendimientos como ATLAS y JINTOKU.',
 'about.f1':'Basado en','about.f2':'Estudio','about.f2v':'Ing. Civil Informática · USS','about.f3':'Busco','about.f3v':'Práctica profesional',
 'proj.t':'Proyectos','proj.hint':'Arrastra la ruleta o usa las flechas. Toca una tarjeta para ver el detalle.','proj.stage':'Ruleta de proyectos. Flechas para girar, Enter para abrir.','proj.prev':'Proyecto anterior','proj.next':'Proyecto siguiente','proj.detail':'Detalle de proyectos','proj.see':'Ver','proj.contrib':'Mi contribución:','proj.work':'作品',
 'skills.t':'Habilidades',
@@ -352,14 +355,14 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'g.progress':'Progreso','g.eyes':'ojos','g.start':'Inicio','g.target':'Fecha objetivo','g.done':'Cumplido el','g.notes':'Notas','g.daruma':'Daruma de',
 'exp.t':'Experiencia','exp.certs':'Formación y certificaciones','c.done':'Completado','c.wip':'Preseleccionado',
 'ct.t':'CONSTRUYAMOS<br>ALGO <em>GRANDE.</em>','ct.n':'Nombre','ct.e':'Tu correo','ct.m':'Mensaje','ct.send':'ENVIAR MENSAJE','ct.note':'Se abrirá tu aplicación de correo con el mensaje listo.','ct.subject':'Contacto desde tu portafolio: ',
-'ft.top':'Volver arriba ↑','close':'Cerrar','lang.btn':'EN','lang.al':'Switch to English',
+'ft.top':'Volver arriba ↑','cv.dl':'Descargar CV','close':'Cerrar','lang.btn':'EN','lang.al':'Switch to English',
 'doc.title':'Benjamín González | Desarrollo de software, datos y automatización','doc.desc':'Portafolio de Benjamín González, estudiante de Ingeniería Civil Informática en la Universidad San Sebastián. Desarrollo de software, análisis de datos, automatización e infraestructura.',
 'p.title':'Conóceme, VISAQ','p.sub':'Benjamín González · 22 años','p.h1':'Mi persona','p.t1':'En realidad nadie me llama Benjamín: casi todos me llaman <strong>VISAQ</strong>. Me gusta la música y me encantan los animes.','p.h2':'Mi familia','p.t2':'Amo profundamente a mi familia.','p.h3':'Katalina','p.t3':'Tengo una novia que se llama Katalina, y ella está incluida en todos mis sueños :3','p.h4':'Mi sueño','p.t4':'Quiero aprender siempre, crear algo grande y dejar una huella importante en el mundo. También sueño con conocer Japón.','p.song':'Escuchar “Nights” — Frank Ocean ↗'},
 en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.skills':'Skills','nav.goals':'Goals','nav.exp':'Experience','nav.contact':'Contact','nav.menu':'Menu','nav.close':'Close',
 'hero.wel':'WELCOME TO MY WORLD','hero.orb':'Invert colors','hero.title':'Portfolio','hero.r1':'Computer Engineering','hero.r2':'Software / Data / Automation','hero.cue':'SCROLL +',
 'about.t':'About me','about.seal':'Open personal details','about.hint':'↑ Tap me',
 'about.p1':'I’m Benjamín, though almost everyone knows me as VISAQ. I study Computer Engineering (Ingeniería Civil Informática) at Universidad San Sebastián in Chile, and I’m into software development, data analysis and process automation.',
-'about.p2':'I’m driven by building technology that solves real problems, combining analytical thinking, programming and continuous learning. Besides studying, I work as a Mathematics teaching assistant and take part in ventures like ATLAS and JINTOKU.',
+'about.p2':'I’m driven by building technology that solves real problems, combining analytical thinking, programming and continuous learning. Besides studying, I work as a Mathematics teaching assistant and build startup prototypes like ATLAS and JINTOKU.',
 'about.f1':'Based in','about.f2':'Studying','about.f2v':'Computer Engineering · USS','about.f3':'Looking for','about.f3v':'Internship',
 'proj.t':'Projects','proj.hint':'Drag the wheel or use the arrows. Tap a card to see the details.','proj.stage':'Project wheel. Arrow keys to rotate, Enter to open.','proj.prev':'Previous project','proj.next':'Next project','proj.detail':'Project details','proj.see':'View','proj.contrib':'My contribution:','proj.work':'作品',
 'skills.t':'Skills',
@@ -368,20 +371,20 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'g.progress':'Progress','g.eyes':'eyes','g.start':'Started','g.target':'Target date','g.done':'Achieved on','g.notes':'Notes','g.daruma':'Daruma for',
 'exp.t':'Experience','exp.certs':'Training & certifications','c.done':'Completed','c.wip':'Shortlisted',
 'ct.t':'LET’S BUILD<br>SOMETHING <em>GREAT.</em>','ct.n':'Name','ct.e':'Your email','ct.m':'Message','ct.send':'SEND MESSAGE','ct.note':'Your email app will open with the message ready to send.','ct.subject':'Contact from your portfolio: ',
-'ft.top':'Back to top ↑','close':'Close','lang.btn':'ES','lang.al':'Cambiar a español',
+'ft.top':'Back to top ↑','cv.dl':'Download résumé','close':'Close','lang.btn':'ES','lang.al':'Cambiar a español',
 'doc.title':'Benjamín González | Software development, data & automation','doc.desc':'Portfolio of Benjamín González, Computer Engineering student at Universidad San Sebastián. Software development, data analysis, automation and infrastructure.',
 'p.title':'Meet VISAQ','p.sub':'Benjamín González · 22 years old','p.h1':'About me','p.t1':'Nobody actually calls me Benjamín: almost everyone calls me <strong>VISAQ</strong>. I love music and I’m a big anime fan.','p.h2':'My family','p.t2':'I love my family deeply.','p.h3':'Katalina','p.t3':'I have a girlfriend named Katalina, and she’s part of every dream I have :3','p.h4':'My dream','p.t4':'To keep learning, build something great and leave a meaningful mark on the world. I also dream of visiting Japan.','p.song':'Listen to “Nights” — Frank Ocean ↗'}
 };
 /* Traducciones de etiquetas cortas (tecnologías y habilidades) */
-const TT={'Desarrollo web':'Web development','Sistemas operativos':'Operating systems','Algoritmos':'Algorithms','Colas':'Queues','Pruebas':'Testing','Series temporales':'Time series','Pronósticos':'Forecasting','Modelamiento':'Data modeling','Integridad':'Referential integrity','Virtualización':'Virtualization','Terminal':'Command line','Sistemas':'Systems','Redes':'Networking','Educación':'Education','Planificación':'Planning','Diseño de materiales':'Material design','Contenido':'Content','Modelo de negocio':'Business model','Integración':'Integration','Programación':'Programming','Desarrollo de software':'Software development','Datos y análisis':'Data & analysis','Infraestructura y sistemas':'Infrastructure & systems','Automatización':'Automation','Integración de servicios':'Service integration','Análisis estadístico':'Statistical analysis','Modelamiento de datos':'Data modeling','Redes informáticas':'Computer networks','Integración de APIs':'API integration','Automatización de procesos':'Process automation','Liderazgo':'Leadership','Comunicación efectiva':'Effective communication','Trabajo en equipo':'Teamwork','Enseñanza':'Teaching','Habilidades personales':'Soft skills','Programador de tareas':'Task Scheduler'};
+const TT={'Desarrollo web':'Web development','Sistemas operativos':'Operating systems','Algoritmos':'Algorithms','Colas':'Queues','Pruebas':'Testing','Series temporales':'Time series','Pronósticos':'Forecasting','Modelamiento':'Data modeling','Integridad':'Referential integrity','Virtualización':'Virtualization','Terminal':'Command line','Sistemas':'Systems','Redes':'Networking','Educación':'Education','Planificación':'Planning','Diseño de materiales':'Material design','Contenido':'Content','Modelo de negocio':'Business model','Integración':'Integration','Programación':'Programming','Desarrollo de software':'Software development','Datos y análisis':'Data & analysis','Infraestructura y sistemas':'Infrastructure & systems','Automatización':'Automation','Integración de servicios':'Service integration','Análisis estadístico':'Statistical analysis','Modelamiento de datos':'Data modeling','Redes informáticas':'Computer networks','Integración de APIs':'API integration','Automatización de procesos':'Process automation','Liderazgo':'Leadership','Comunicación efectiva':'Effective communication','Trabajo en equipo':'Teamwork','Enseñanza':'Teaching','Habilidades personales':'Soft skills','Programador de tareas':'Task Scheduler','ANOVA y regresiones':'ANOVA & regression','Adaptabilidad':'Adaptability','Pensamiento analítico':'Analytical thinking','Idiomas':'Languages','Español (nativo)':'Spanish (native)','Inglés (intermedio)':'English (intermediate)','Electrónica':'Electronics','Trabajo en equipo':'Teamwork'};
 
 /* ===== PROYECTOS =====  p:1 = aparece en el detalle. r = tu contribución (vacío = no se muestra). */
 const D=[
-{b:'ATLAS',k:'起点',p:1,n:{es:'ATLAS',en:'ATLAS'},t:{es:'Emprendimiento tecnológico · Proyecto destacado',en:'Tech startup · Featured project'},
- d:{es:'ATLAS es una plataforma que busca conectar distintos actores del ecosistema comercial y facilitar las relaciones entre negocios y compradores. Aborda la dificultad de hacer visibles las oportunidades comerciales y centraliza el descubrimiento de productos y emprendimientos en una experiencia digital orientada al marketplace y la monetización.',en:'ATLAS is a platform that connects different players in the commercial ecosystem and makes it easier for businesses and buyers to find each other. It tackles the problem of making commercial opportunities visible, bringing product and small-business discovery together in a marketplace-oriented digital experience.'},
+{b:'ATLAS',k:'起点',p:1,n:{es:'ATLAS',en:'ATLAS'},t:{es:'Emprendimiento tecnológico · Prototipo',en:'Tech startup · Prototype'},
+ d:{es:'ATLAS es un prototipo, aún no público, de una plataforma que busca conectar distintos actores del ecosistema comercial y facilitar las relaciones entre negocios y compradores. Aborda la dificultad de hacer visibles las oportunidades comerciales y centraliza el descubrimiento de productos y emprendimientos en una experiencia digital orientada al marketplace y la monetización.',en:'ATLAS is a prototype, not yet public, of a platform that connects different players in the commercial ecosystem and makes it easier for businesses and buyers to find each other. It tackles the problem of making commercial opportunities visible, bringing product and small-business discovery together in a marketplace-oriented digital experience.'},
  tech:['Supabase','GitHub','Vercel','Desarrollo web','APIs'],
  r:{es:'Participo en el desarrollo del producto digital dentro de un equipo de cinco integrantes, colaborando en la construcción tecnológica de la plataforma, la integración de servicios y la evolución de la experiencia de usuario.',en:'I’m part of a five-person team building the digital product, working on the platform’s technical development, service integration and the evolution of its user experience.'},
- l:[[{es:'Ver plataforma',en:'Visit platform'},'https://somosatlas.vercel.app/'],[{es:'Ver repositorio',en:'View repository'},'https://github.com/bgonzalezc/app-bazares']]},
+ l:[]},
 {b:'PROCESS PLANNER',k:'解析',p:1,n:{es:'Simulador de planificación de procesos',en:'CPU scheduling simulator'},t:{es:'Sistemas operativos · Python',en:'Operating systems · Python'},
  d:{es:'Proyecto académico que implementa desde cero un simulador de planificación de procesos de corto plazo. Modela estados de ejecución, colas, CPU, bloqueo por E/S y los algoritmos FIFO, SJF, SRTF, Round Robin y prioridades, mostrando trazas, diagrama de Gantt y métricas de retorno, respuesta y espera.',en:'Academic project that implements a short-term process scheduling simulator from scratch. It models execution states, queues, CPU, I/O blocking and the FIFO, SJF, SRTF, Round Robin and priority algorithms, showing traces, a Gantt chart and turnaround, response and waiting-time metrics.'},
  tech:['Python','Sistemas operativos','Algoritmos','Colas','Pruebas'],
@@ -405,10 +408,13 @@ const D=[
  d:{es:'Proyecto académico grupal con Linux Mint Cinnamon y máquinas virtuales. Se practicó configuración de sistemas, administración básica, permisos, terminal, servicios y operación de entornos aislados para comprender mejor el funcionamiento de sistemas y redes.',en:'Group academic project using Linux Mint Cinnamon and virtual machines. We practised system configuration, basic administration, permissions, the command line, services and isolated environments to better understand how systems and networks work.'},
  tech:['Linux Mint','Virtualización','Terminal','Sistemas','Redes'],
  r:{es:'Colaboré en la configuración del entorno, la experimentación técnica y la resolución de problemas dentro del trabajo grupal.',en:'I helped set up the environment, ran technical experiments and solved problems within the team.'},l:[]},
-{b:'JINTOKU',k:'教育',p:1,n:{es:'JINTOKU',en:'JINTOKU'},t:{es:'Emprendimiento educativo · En desarrollo',en:'Education startup · In progress'},
- d:{es:'Iniciativa educativa que facilita el acceso a materiales de preparación PAES, ensayos y ejercicios similares a los del proceso. Organiza los contenidos por ejes temáticos y apoya el estudio con recursos diseñados y reforzamientos académicos.',en:'Education initiative that makes it easier to access preparation material for the PAES (Chile’s university admission test), including mock exams and practice exercises. Content is organised by subject area and backed by purpose-made resources and tutoring.'},
+{b:'JINTOKU',k:'教育',p:1,n:{es:'JINTOKU',en:'JINTOKU'},t:{es:'Emprendimiento educativo · Prototipo',en:'Education startup · Prototype'},
+ d:{es:'Prototipo, aún no público, de una iniciativa educativa que facilita el acceso a materiales de preparación PAES, ensayos y ejercicios similares a los del proceso. Organiza los contenidos por ejes temáticos y apoya el estudio con recursos diseñados y reforzamientos académicos.',en:'Prototype, not yet public, of an education initiative that makes it easier to access preparation material for the PAES (Chile’s university admission test), including mock exams and practice exercises. Content is organised by subject area and backed by purpose-made resources and tutoring.'},
  tech:['Educación','Planificación','Diseño de materiales','Contenido','Modelo de negocio'],
  r:{es:'Participo en la organización de contenidos, la estructura de ejes temáticos, la elaboración de ejercicios, el diseño de materiales y la planificación de clases.',en:'I work on organising content, structuring subject areas, writing exercises, designing materials and planning classes.'},l:[]},
+{b:'AUTO EV',k:'動力',p:1,n:{es:'Auto eléctrico autónomo',en:'Autonomous electric car'},t:{es:'Proyecto universitario · Electrónica',en:'University project · Electronics'},
+ d:{es:'Diseño y construcción en equipo de un vehículo eléctrico autónomo, capaz de desplazarse solo mediante un sistema de guía programado. Proyecto integrador de electrónica, programación y trabajo en equipo.',en:'Team design and build of an autonomous electric vehicle that drives itself using a programmed guidance system. An integrative project combining electronics, programming and teamwork.'},
+ tech:['Electrónica','Programación','Trabajo en equipo'],r:null,l:[]},
 {b:'AUTOMATION',k:'自動',n:{es:'Automatización',en:'Automation'},t:{es:'Procesos · Integración de servicios',en:'Processes · Service integration'},
  d:{es:'Experimentos y soluciones para reducir trabajo repetitivo con Google Apps Script, Google Sheets, APIs y programación. Me interesa integrar herramientas y transformar datos de procesos cotidianos en resultados utilizables.',en:'Experiments and solutions that cut repetitive work using Google Apps Script, Google Sheets, APIs and code. I enjoy connecting tools and turning everyday process data into useful results.'},
  tech:['Google Apps Script','Google Sheets','APIs','Python','Integración'],r:null,l:[]},
@@ -417,25 +423,26 @@ const D=[
  tech:['Linux','Redes','OpenSSH','Docker','Virtualización','Git'],r:null,l:[]}
 ];
 const SK={
-'Programación':['Python','R','JavaScript','C','Julia','SQL'],
+'Programación':['Python','R','JavaScript','C','Julia','SQL','PL/pgSQL'],
 'Desarrollo de software':['Flask','Node.js','Backend','APIs REST','Integración de servicios','Supabase','Vercel'],
-'Datos y análisis':['Excel','Análisis estadístico','Modelamiento de datos','Series temporales','Pronósticos','MySQL'],
-'Infraestructura y sistemas':['Linux','Docker','Docker Compose','WSL2','Git','GitHub','Redes informáticas','OpenSSH','Virtualización','PowerShell'],
+'Datos y análisis':['Excel','Power BI','Análisis estadístico','ANOVA y regresiones','Modelamiento de datos','Series temporales','Pronósticos','MySQL'],
+'Infraestructura y sistemas':['Linux','Docker','Docker Compose','WSL2','Git','GitHub','Redes informáticas','IPv4 / IPv6','OpenSSH','Virtualización','PowerShell'],
 'Automatización':['Google Apps Script','Google Sheets','Integración de APIs','Automatización de procesos'],
-'Habilidades personales':['Enseñanza','Comunicación efectiva','Liderazgo','Trabajo en equipo']
+'Habilidades personales':['Enseñanza','Comunicación efectiva','Liderazgo','Trabajo en equipo','Adaptabilidad','Pensamiento analítico'],
+'Idiomas':['Español (nativo)','Inglés (intermedio)']
 };
 const EXP=[
 {h:{es:'Ingeniería Civil Informática',en:'Computer Engineering (Ingeniería Civil Informática)'},w:{es:'Universidad San Sebastián · 2024 – actualidad',en:'Universidad San Sebastián · 2024 – present'},
- d:{es:'Cursando actualmente el sexto semestre. Formación orientada al desarrollo de software, el análisis de datos, los sistemas, las redes y la resolución de problemas tecnológicos.',en:'Currently in my sixth semester. Training focused on software development, data analysis, systems, networking and technical problem solving.'}},
-{h:{es:'Ayudante de Matemáticas',en:'Mathematics Teaching Assistant'},w:{es:'Universidad San Sebastián · Sedes Los Leones y Bellavista',en:'Universidad San Sebastián · Los Leones and Bellavista campuses'},
- d:{es:'Ayudante académico de estudiantes de Ingeniería, Geología, Tecnología Médica y Kinesiología. Apoyo la comprensión de contenidos, la resolución de ejercicios y el desarrollo del razonamiento lógico. Esta experiencia ha fortalecido mi comunicación, responsabilidad, organización y capacidad para explicar problemas complejos con claridad.',en:'Teaching assistant for Engineering, Geology, Medical Technology and Physical Therapy students. I help them understand course content, solve exercises and develop logical reasoning. This role has strengthened my communication, responsibility, organisation and ability to explain complex problems clearly.'}}
+ d:{es:'Cursando actualmente el tercer año. Formación orientada al desarrollo de software, el análisis de datos, los sistemas, las redes y la resolución de problemas tecnológicos.',en:'Currently in my third year. Training focused on software development, data analysis, systems, networking and technical problem solving.'}},
+{h:{es:'Profesor particular de Matemáticas y Ayudante de Cátedra',en:'Private Mathematics Tutor & Teaching Assistant'},w:{es:'Independiente · Universidad San Sebastián (sedes Los Leones y Bellavista) · 2024 – actualidad',en:'Self-employed · Universidad San Sebastián (Los Leones and Bellavista campuses) · 2024 – present'},
+ d:{es:'Más de 100 estudiantes atendidos de Ingeniería, Geología, Tecnología Médica, Kinesiología y educación media, incluyendo preparación PAES. Apoyo la comprensión de contenidos, la resolución de ejercicios y el desarrollo del razonamiento lógico. Esta experiencia ha fortalecido mi comunicación, responsabilidad, organización y capacidad para explicar problemas complejos con claridad.',en:'Tutored 100+ students from Engineering, Geology, Medical Technology, Physical Therapy and high school, including PAES preparation. I help them understand course content, solve exercises and develop logical reasoning. This role has strengthened my communication, responsibility, organisation and ability to explain complex problems clearly.'}}
 ];
 const CERTS=[
 {h:'Cisco CCNA 1',o:'Cisco Networking Academy',s:'done'},
 {h:'Cisco CCNA 2',o:'Cisco Networking Academy',s:'done'},
 {h:'IBM Data Analysis',o:'IBM',s:'done'},
-{h:{es:'Liderazgo USS',en:'Leadership (USS)'},o:'Universidad San Sebastián',s:'done'},
-{h:{es:'Primeros Auxilios Psicológicos',en:'Psychological First Aid'},o:'',s:'done'},
+{h:{es:'Programa "Yo Líder"',en:'"Yo Líder" Leadership Program'},o:'Universidad San Sebastián',s:'done'},
+{h:{es:'Primeros Auxilios Psicológicos',en:'Psychological First Aid'},o:'Universidad San Sebastián',s:'done'},
 {h:{es:'Comunicación Afectiva',en:'Affective Communication'},o:'Santander',s:'done'},
 {h:'SPEEXX Core USS',o:{es:'Universidad San Sebastián · Programa no completado',en:'Universidad San Sebastián · Programme not completed'},s:'wip'}
 ];
@@ -654,6 +661,7 @@ function applyLang(){
   $$('[data-i-html]').forEach(el=>el.innerHTML=t(el.dataset.iHtml));
   $$('[data-i-ph]').forEach(el=>el.placeholder=t(el.dataset.iPh));
   $$('[data-i-al]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.iAl)));
+  $$('[data-cv]').forEach(a=>a.href='cv/CV_Benjamin_Gonzalez_'+lang.toUpperCase()+'.pdf');
   const lb=$('#lang');lb.textContent=t('lang.btn');lb.setAttribute('aria-label',t('lang.al'));
   menu.textContent=t(nav.classList.contains('open')?'nav.close':'nav.menu');
   renderRows();renderSkills();renderExp();renderGoals();renderRing();

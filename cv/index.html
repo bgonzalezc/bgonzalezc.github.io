@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Benjamín González Carrasco</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800;900&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@1,700&family=Pinyon+Script&family=Noto+Serif+JP:wght@900&display=block" rel="stylesheet">
+<!--
+  Plantilla del CV. Se ve en el navegador (cv/?lang=en para inglés) y se exporta a PDF
+  con Playwright: cv/CV_Benjamin_Gonzalez_ES.pdf y cv/CV_Benjamin_Gonzalez_EN.pdf.
+  Para cambiar el contenido, edita el objeto CV más abajo.
+-->
+<style>
+@page{size:A4;margin:0}
+:root{--r:#d71920;--k:#0d0b0a;--cream:#fbf7f0;--muted:#5f5a55;--d:"Unbounded","Arial Black",sans-serif;--b:"Archivo",Arial,sans-serif}
+*{box-sizing:border-box}
+html{background:#d9d4cc}
+body{margin:0;font:400 8.6pt/1.42 var(--b);color:var(--k);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:210mm;height:297mm;margin:0 auto;background:#fff;overflow:hidden;display:grid;grid-template-columns:64mm 1fr;grid-template-rows:auto minmax(0,1fr)}
+@media screen{.page{margin:24px auto;box-shadow:0 10px 40px #0003}}
+a{color:inherit;text-decoration:none}
+
+/* CABECERA */
+header{grid-column:1/-1;position:relative;display:flex;align-items:center;gap:7mm;padding:9mm 12mm 7mm;background:var(--k);color:#fff;overflow:hidden}
+header::after{content:"";position:absolute;right:-14mm;top:-14mm;width:62mm;height:62mm;border-radius:50%;opacity:.22;background:
+radial-gradient(circle at 50% 100%,transparent 0 24%,var(--r) 25% 29%,transparent 30%) 0 0/9mm 4.5mm,
+radial-gradient(circle at 50% 100%,transparent 0 24%,var(--r) 25% 29%,transparent 30%) 4.5mm 2.25mm/9mm 4.5mm}
+.seal{position:relative;flex:0 0 27mm;height:27mm;border-radius:50%;background:var(--r);border:2px solid #fff;display:grid;place-items:center;box-shadow:2.2mm 2.2mm 0 #fff;transform:rotate(-4deg)}
+.seal::before{content:"";position:absolute;inset:2mm;border:1px solid #fff;border-radius:50%}
+.seal b{font:italic 700 25pt/1 "Cormorant Garamond",serif}
+.seal small{position:absolute;bottom:4.2mm;font:900 4.6pt "Noto Serif JP",serif;letter-spacing:.18em}
+.who{position:relative;z-index:1;flex:1}
+.who h1{margin:0;font:400 30pt/1.05 "Pinyon Script",cursive;letter-spacing:-.01em}
+.who .role{margin:1.5mm 0 3mm;font:900 9.4pt/1.25 var(--d);letter-spacing:-.01em;text-transform:uppercase}
+.who .role em{font-style:normal;color:var(--r)}
+.contact{display:flex;flex-wrap:wrap;gap:1mm 4mm;margin:0;padding:0;list-style:none;font:600 7.6pt var(--b);color:#e6e1da}
+.contact li::before{content:"";display:inline-block;width:1.4mm;height:1.4mm;margin-right:1.6mm;border-radius:50%;background:var(--r);vertical-align:.25mm}
+.vk{position:absolute;right:9mm;top:8mm;z-index:1;writing-mode:vertical-rl;font:900 7pt/1 "Noto Serif JP",serif;letter-spacing:.3em;color:#fff;opacity:.8}
+
+/* COLUMNAS */
+aside{background:var(--cream);padding:7mm 6mm 8mm 9mm;border-right:.6mm solid var(--k)}
+main{padding:7mm 11mm 8mm 8mm;position:relative}
+h2{display:flex;align-items:center;gap:2.2mm;margin:0 0 2.6mm;font:900 8.2pt/1 var(--d);letter-spacing:.02em;text-transform:uppercase}
+h2::before{content:attr(data-k);display:grid;place-items:center;width:5.4mm;height:5.4mm;border-radius:50%;background:var(--r);color:#fff;font:900 6pt/1 "Noto Serif JP",serif}
+h2::after{content:"";flex:1;height:.5mm;background:var(--k)}
+section{margin-bottom:5mm}
+section:last-child{margin-bottom:0}
+p{margin:0}
+.profile{font-size:8.5pt;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;gap:1.2mm;margin:1mm 0 2.6mm;padding:0;list-style:none}
+.tags li{border:.35mm solid var(--k);padding:.5mm 1.7mm;font:600 7.2pt/1.25 var(--b);background:#fff}
+.tags.red li{border-color:var(--r);color:var(--r)}
+.sk h3{margin:0;font:800 6.6pt var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--r)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding-left:3mm;margin-bottom:1.2mm}
+.list li::before{content:"";position:absolute;left:0;top:1.55mm;width:1.3mm;height:1.3mm;background:var(--r);transform:rotate(45deg)}
+.list b{font-weight:800}
+.list small{display:block;color:var(--muted);font-size:7.2pt}
+.lang{display:grid;grid-template-columns:auto 1fr;gap:.8mm 3mm;font-size:8.2pt}
+.lang b{font-weight:800}
+.dots{display:inline-flex;gap:.9mm;vertical-align:middle;margin-left:1.5mm}
+.dots i{width:2mm;height:2mm;border:.35mm solid var(--k);border-radius:50%}
+.dots i.f{background:var(--k)}
+
+.item{margin-bottom:3.2mm;break-inside:avoid}
+.item:last-child{margin-bottom:0}
+.it{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+.it h3{margin:0;font:800 9pt/1.2 var(--d);letter-spacing:-.02em}
+.it time{flex:none;font:700 7.2pt var(--b);color:var(--r);letter-spacing:.04em}
+.org{margin:.4mm 0 1mm;font:italic 400 8pt var(--b);color:var(--muted)}
+.item ul{margin:0;padding:0 0 0 3.6mm}
+.item li{margin-bottom:.5mm}
+.item li::marker{color:var(--r)}
+.badge{display:inline-block;margin-left:1.5mm;padding:.2mm 1.4mm;border:.35mm solid var(--r);color:var(--r);font:800 5.8pt var(--b);letter-spacing:.1em;text-transform:uppercase;vertical-align:.4mm}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm 5mm}
+.proj .item{margin:0}
+.proj h3{margin:0;font:800 8.4pt/1.2 var(--d);letter-spacing:-.02em}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}
+.stack{display:block;margin:.4mm 0 .8mm;font:700 6.6pt var(--b);letter-spacing:.08em;text-transform:uppercase;color:var(--r)}
+.proj p{font-size:7.9pt;line-height:1.4}
+.more{position:absolute;left:8mm;right:11mm;bottom:6mm;display:flex;justify-content:space-between;align-items:center;padding-top:2mm;border-top:.35mm dashed #bbb;font:600 7pt var(--b);color:var(--muted)}
+.more b{color:var(--r)}
+.more span:last-child{font:900 7pt "Noto Serif JP",serif;letter-spacing:.3em;color:var(--k)}
+</style>
+</head>
+<body>
+<div class="page" id="cv"></div>
+<script>
+const CV={
+es:{
+  role:'Estudiante de Ingeniería Civil Informática · <em>Busco práctica profesional</em>',
+  contact:['Santiago, Chile','+56 9 4544 3987','benjamingonzalezc3@gmail.com','bgonzalezc.github.io','github.com/bgonzalezc','linkedin.com/in/benjamín-gonzález-carrasco-08227832a'],
+  h:{profile:'Perfil',skills:'Habilidades',soft:'Competencias',lang:'Idiomas',certs:'Certificaciones',exp:'Experiencia',proj:'Proyectos',edu:'Formación'},
+  profile:'Estudiante de tercer año de Ingeniería Civil Informática en la Universidad San Sebastián. Tengo experiencia práctica en desarrollo web, análisis de datos, bases de datos e infraestructura con Docker y Linux, y he apoyado como profesor y ayudante a más de 100 estudiantes. Busco una práctica en desarrollo de software, datos o infraestructura TI.',
+  skills:[['Lenguajes',['Python','SQL · PL/pgSQL','R','C','JavaScript','Julia']],['Desarrollo',['Git y GitHub','APIs REST','Flask','Node.js','Supabase','Vercel']],['Datos',['MySQL','Power BI','Excel','ANOVA y regresiones','Series temporales']],['Infraestructura y redes',['Linux','Docker','WSL2','IPv4 / IPv6','OpenSSH','PowerShell']]],
+  soft:['Comunicación efectiva','Liderazgo de equipos','Trabajo en equipo','Pensamiento analítico','Adaptabilidad','Autonomía'],
+  langs:[['Español','Nativo',3],['Inglés','Intermedio',2]],
+  certs:[['Cisco CCNA 1 y CCNA 2','Cisco Networking Academy · redes, switching, routing y wireless'],['IBM Data Analysis','IBM'],['Programa "Yo Líder"','Universidad San Sebastián'],['Primeros Auxilios Psicológicos','Universidad San Sebastián'],['Comunicación Afectiva','Santander']],
+  exp:[
+    {t:'Profesor particular de Matemáticas y Ayudante de Cátedra',o:'Independiente · Universidad San Sebastián',d:'2024 – presente',b:['Más de 100 estudiantes atendidos de Ingeniería, Geología, Kinesiología, Tecnología Médica y educación media.','Clases de cálculo y álgebra para universitarios y preparación PAES en matemáticas.','Material didáctico personalizado según el nivel de cada estudiante.']},
+    {t:'Auxiliar de aseo',o:'C&G Facility',d:'2025 – presente',b:['Trabajo en equipo con personas de distintos orígenes, responsabilidad y adaptación en un entorno dinámico.']}
+  ],
+  proj:[
+    {t:'ATLAS',s:'Supabase · Vercel · GitHub',p:'Prototipo de marketplace que conecta negocios y compradores. Desarrollo en un equipo de cinco personas.',x:'Prototipo'},
+    {t:'Simulador de planificación de procesos',s:'Python',p:'FIFO, SJF, SRTF, Round Robin y prioridades, con diagrama de Gantt y métricas. Desarrollé la interfaz de consola.'},
+    {t:'Immich Homelab',s:'Docker · WSL2 · PowerShell',p:'Servidor privado de respaldo de fotos con Immich y PostgreSQL, con scripts de monitorización automatizada.'},
+    {t:'Base de datos CVTM',s:'MySQL 8',p:'Modelo relacional de una veterinaria: clientes, citas, fichas, inventario y ventas, con integridad referencial.'},
+    {t:'Series temporales',s:'R',p:'Pronóstico de un embalse; modelo ARIMA(0,2,3) seleccionado por AIC y validado con Ljung-Box.'},
+    {t:'Auto eléctrico autónomo',s:'Electrónica · Programación',p:'Vehículo que se desplaza solo con un sistema de guía programado. Proyecto universitario en equipo.'},
+    {t:'JINTOKU',s:'Educación · Contenidos',p:'Prototipo de emprendimiento educativo: ejercicios y materiales PAES organizados por ejes temáticos.',x:'Prototipo'}
+  ],
+  edu:{t:'Ingeniería Civil Informática',o:'Universidad San Sebastián · Santiago, Chile',d:'2024 – presente · 3.er año'},
+  more:'Más proyectos, código y detalles en <b>bgonzalezc.github.io</b>'
+},
+en:{
+  role:'Computer Engineering Student · <em>Seeking an internship</em>',
+  contact:['Santiago, Chile','+56 9 4544 3987','benjamingonzalezc3@gmail.com','bgonzalezc.github.io','github.com/bgonzalezc','linkedin.com/in/benjamín-gonzález-carrasco-08227832a'],
+  h:{profile:'Profile',skills:'Skills',soft:'Strengths',lang:'Languages',certs:'Certifications',exp:'Experience',proj:'Projects',edu:'Education'},
+  profile:'Third-year Computer Engineering (Ingeniería Civil Informática) student at Universidad San Sebastián, Chile. Hands-on experience in web development, data analysis, databases and infrastructure with Docker and Linux, and I have tutored more than 100 students. Seeking an internship in software development, data or IT infrastructure.',
+  skills:[['Languages',['Python','SQL · PL/pgSQL','R','C','JavaScript','Julia']],['Development',['Git & GitHub','REST APIs','Flask','Node.js','Supabase','Vercel']],['Data',['MySQL','Power BI','Excel','ANOVA & regression','Time series']],['Infrastructure & networking',['Linux','Docker','WSL2','IPv4 / IPv6','OpenSSH','PowerShell']]],
+  soft:['Effective communication','Team leadership','Teamwork','Analytical thinking','Adaptability','Self-motivation'],
+  langs:[['Spanish','Native',3],['English','Intermediate',2]],
+  certs:[['Cisco CCNA 1 & CCNA 2','Cisco Networking Academy · networking, switching, routing and wireless'],['IBM Data Analysis','IBM'],['"Yo Líder" Leadership Program','Universidad San Sebastián'],['Psychological First Aid','Universidad San Sebastián'],['Affective Communication','Santander']],
+  exp:[
+    {t:'Private Mathematics Tutor & Teaching Assistant',o:'Self-employed · Universidad San Sebastián',d:'2024 – present',b:['Tutored 100+ students from Engineering, Geology, Physical Therapy, Medical Technology and high school.','Calculus and algebra support for university students and PAES (university admission test) preparation.','Designed learning materials tailored to each student’s level.']},
+    {t:'Cleaning Assistant',o:'C&G Facility',d:'2025 – present',b:['Teamwork with people from diverse backgrounds, responsibility and adaptability in a fast-paced environment.']}
+  ],
+  proj:[
+    {t:'ATLAS',s:'Supabase · Vercel · GitHub',p:'Marketplace prototype connecting local businesses and buyers. Built within a five-person team.',x:'Prototype'},
+    {t:'CPU scheduling simulator',s:'Python',p:'FIFO, SJF, SRTF, Round Robin and priority scheduling with a Gantt chart and metrics. I built the console interface.'},
+    {t:'Immich Homelab',s:'Docker · WSL2 · PowerShell',p:'Self-hosted photo backup server with Immich and PostgreSQL, plus automated monitoring scripts.'},
+    {t:'CVTM database',s:'MySQL 8',p:'Relational model for a vet clinic: clients, appointments, records, inventory and sales, with referential integrity.'},
+    {t:'Time series forecasting',s:'R',p:'Reservoir forecast; ARIMA(0,2,3) model selected by AIC and validated with the Ljung-Box test.'},
+    {t:'Autonomous electric car',s:'Electronics · Programming',p:'Vehicle that drives itself using a programmed guidance system. University team project.'},
+    {t:'JINTOKU',s:'Education · Content',p:'Education startup prototype: PAES exercises and materials organised by subject area.',x:'Prototype'}
+  ],
+  edu:{t:'Computer Engineering (Ingeniería Civil Informática)',o:'Universidad San Sebastián · Santiago, Chile',d:'2024 – present · 3rd year'},
+  more:'More projects, code and details at <b>bgonzalezc.github.io</b>'
+}};
+const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'es',c=CV[lang];
+document.documentElement.lang=lang;
+const links={'benjamingonzalezc3@gmail.com':'mailto:benjamingonzalezc3@gmail.com','bgonzalezc.github.io':'https://bgonzalezc.github.io','github.com/bgonzalezc':'https://github.com/bgonzalezc','+56 9 4544 3987':'tel:+56945443987'};
+const li=x=>links[x]?'<li><a href="'+links[x]+'">'+x+'</a></li>':(x.startsWith('linkedin')?'<li><a href="https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/">LinkedIn</a></li>':'<li>'+x+'</li>');
+const H=(k,j)=>'<h2 data-k="'+j+'">'+c.h[k]+'</h2>';
+document.getElementById('cv').innerHTML=
+'<header><div class="seal"><b>BG</b><small>ベンジャミン</small></div><div class="who"><h1>Benjamín González Carrasco</h1><p class="role">'+c.role+'</p><ul class="contact">'+c.contact.map(li).join('')+'</ul></div><div class="vk">履歴書</div></header>'+
+'<aside>'+
+ '<section>'+H('profile','人')+'<p class="profile">'+c.profile+'</p></section>'+
+ '<section class="sk">'+H('skills','技')+c.skills.map(s=>'<h3>'+s[0]+'</h3><ul class="tags">'+s[1].map(x=>'<li>'+x+'</li>').join('')+'</ul>').join('')+'</section>'+
+ '<section>'+H('soft','心')+'<ul class="tags red">'+c.soft.map(x=>'<li>'+x+'</li>').join('')+'</ul></section>'+
+ '<section>'+H('lang','言')+'<div class="lang">'+c.langs.map(l=>'<b>'+l[0]+'</b><span>'+l[1]+'<span class="dots">'+[1,2,3].map(n=>'<i'+(n<=l[2]?' class="f"':'')+'></i>').join('')+'</span></span>').join('')+'</div></section>'+
+'</aside>'+
+'<main>'+
+ '<section>'+H('exp','職')+c.exp.map(e=>'<div class="item"><div class="it"><h3>'+e.t+'</h3><time>'+e.d+'</time></div><p class="org">'+e.o+'</p><ul>'+e.b.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')+'</section>'+
+ '<section>'+H('proj','作')+'<div class="proj">'+c.proj.map(p=>'<div class="item"><h3>'+p.t+(p.x?'<span class="badge">'+p.x+'</span>':'')+'</h3><span class="stack">'+p.s+'</span><p>'+p.p+'</p></div>').join('')+'</div></section>'+
+ '<section>'+H('edu','学')+'<div class="item"><div class="it"><h3>'+c.edu.t+'</h3><time>'+c.edu.d+'</time></div><p class="org">'+c.edu.o+'</p></div></section>'+
+ '<section>'+H('certs','証')+'<ul class="list certs">'+c.certs.map(x=>'<li><b>'+x[0]+'</b><small>'+x[1]+'</small></li>').join('')+'</ul></section>'+
+ '<div class="more"><span>'+c.more+'</span><span>ポートフォリオ</span></div>'+
+'</main>';
+document.title=(lang==='en'?'Resume':'CV')+' · Benjamín González Carrasco';
+</script>
+</body>
+</html>
