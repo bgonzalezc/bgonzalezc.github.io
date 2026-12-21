@@ -321,7 +321,7 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
       <ul class="facts">
         <li><b data-i="about.f1">Basado en</b>Santiago, Chile</li>
         <li><b data-i="about.f2">Estudio</b><span data-i="about.f2v">Ing. Civil Informática · USS</span></li>
-        <li><b data-i="about.f3">Busco</b><span data-i="about.f3v">Práctica profesional</span></li>
+        <li><b data-i="about.f3">Estado</b><span data-i="about.f3v">En práctica</span></li>
       </ul>
       <a class="cvbtn" data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a>
     </div>
@@ -340,18 +340,6 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
   <h2 class="dt rv" data-i="shots.t">En acción</h2>
   <p class="shots-intro rv" data-i="shots.intro">Capturas reales de mis repositorios. Toca una para verla en grande.</p>
   <div class="shots" id="shotlist"></div>
-</section>
-
-<section class="now" id="now">
-  <span class="now-kanji" aria-hidden="true">今</span>
-  <div class="now-in rv">
-    <p class="now-k"><span class="now-dot" aria-hidden="true"></span><span data-i="now.k">Ahora mismo</span></p>
-    <h2 class="now-h" data-i="now.h">Busco mi práctica profesional</h2>
-    <p class="now-p" id="nowp"></p>
-    <ul class="now-l" id="nowl"></ul>
-    <div class="now-cta"><a class="nbtn" href="#contact"><span data-i="now.cta">Escríbeme</span> →</a><a class="nbtn o" data-cv href="cv/CV_Benjamin_Gonzalez_ES.pdf" download><span data-i="cv.dl">Descargar CV</span> ↓</a></div>
-  </div>
-  <ul class="stats rv" id="stats"></ul>
 </section>
 
 <section class="sk" id="skills"><h2 class="st rv" data-i="skills.t">Habilidades</h2><div id="grps"></div></section>
@@ -394,11 +382,6 @@ dialog .x:hover{background:var(--r);border-color:var(--r)}
 <script>
 /* ===== CONFIGURA AQUÍ ===== */
 /* goatcounter: el código de tu cuenta de GoatCounter (por ejemplo 'visaq' si tu panel es visaq.goatcounter.com). Vacío = sin estadísticas. */
-/* Ahora mismo: edita aquí tu disponibilidad y lo que estás haciendo. */
-const NOW={
-  p:{es:'Estudiante de cuarto año de Ingeniería Civil Informática en Santiago, Chile.',en:'Fourth-year Computer Engineering student in Santiago, Chile.'},
-  l:[{es:'Disponibilidad inmediata para práctica profesional',en:'Available for an internship immediately'},{es:'Ayudante de Matemáticas en la USS y profesor particular',en:'Mathematics TA at USS and private tutor'},{es:'Desarrollando ATLAS, mi emprendimiento, con un equipo de cinco',en:'Building ATLAS, my startup, with a team of five'}]
-};
 const CFG={goatcounter:'visaq',email:'benjamingonzalezc3@gmail.com',github:'https://github.com/bgonzalezc',linkedin:'https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/'};
 
 /* ===== TEXTOS (ES / EN) ===== */
@@ -408,7 +391,7 @@ es:{'skip':'Saltar al contenido','nav.about':'Sobre mí','nav.projects':'Proyect
 'about.t':'Sobre mí','about.seal':'Abrir datos personales','about.hint':'↑ Tócame',
 'about.p1':'Soy Benjamín, aunque casi todos me conocen como VISAQ. Estudio Ingeniería Civil Informática en la Universidad San Sebastián.',
 'about.p2':'Me motiva construir soluciones tecnológicas que resuelvan problemas reales, combinando pensamiento analítico, programación y aprendizaje continuo. Además de estudiar, soy ayudante de Matemáticas y creé mis propios emprendimientos, ATLAS y JINTOKU.',
-'about.f1':'Basado en','about.f2':'Estudio','about.f2v':'Ing. Civil Informática · USS','about.f3':'Busco','about.f3v':'Práctica profesional',
+'about.f1':'Basado en','about.f2':'Estudio','about.f2v':'Ing. Civil Informática · USS','about.f3':'Estado','about.f3v':'En práctica',
 'proj.t':'Proyectos','proj.hint':'Arrastra la ruleta o usa las flechas. Toca una tarjeta para ver el detalle.','proj.stage':'Ruleta de proyectos. Flechas para girar, Enter para abrir.','proj.prev':'Proyecto anterior','proj.next':'Proyecto siguiente','proj.see':'Ver','shots.t':'En acción','shots.intro':'Capturas reales de mis repositorios. Toca una para verla en grande.','shots.open':'Ampliar captura:','now.k':'Ahora mismo','now.h':'Busco mi práctica profesional','now.cta':'Escríbeme','now.s1':'estudiantes en mis ayudantías y clases','now.s2':'proyectos en este portafolio','now.s3':'pruebas automatizadas en el simulador de procesos','now.s4':'credenciales verificadas en Credly','proj.contrib':'Mi contribución:','proj.work':'作品',
 'skills.t':'Habilidades',
 'goals.t':'Logros y metas','goals.intro':'En Japón, al proponerse una meta se pinta un ojo del Daruma; cuando se cumple, se pinta el otro. Así llevo la cuenta de mis propósitos.','goals.prev':'Anterior','goals.next':'Siguiente','goals.track':'Galería de logros y metas','goals.pos':'Posición en la galería','goals.go':'Ir a',
@@ -424,7 +407,7 @@ en:{'skip':'Skip to content','nav.about':'About','nav.projects':'Projects','nav.
 'about.t':'About me','about.seal':'Open personal details','about.hint':'↑ Tap me',
 'about.p1':'I’m Benjamín, though almost everyone knows me as VISAQ. I study Computer Engineering (Ingeniería Civil Informática) at Universidad San Sebastián in Chile.',
 'about.p2':'I’m driven by building technology that solves real problems, combining analytical thinking, programming and continuous learning. Besides studying, I work as a Mathematics teaching assistant and I founded my own startups, ATLAS and JINTOKU.',
-'about.f1':'Based in','about.f2':'Studying','about.f2v':'Computer Engineering · USS','about.f3':'Looking for','about.f3v':'Internship',
+'about.f1':'Based in','about.f2':'Studying','about.f2v':'Computer Engineering · USS','about.f3':'Status','about.f3v':'Interning',
 'proj.t':'Projects','proj.hint':'Drag the wheel or use the arrows. Tap a card to see the details.','proj.stage':'Project wheel. Arrow keys to rotate, Enter to open.','proj.prev':'Previous project','proj.next':'Next project','proj.see':'View','shots.t':'In action','shots.intro':'Real screenshots from my repositories. Tap one to see it full size.','shots.open':'Enlarge screenshot:','now.k':'Right now','now.h':'Looking for my internship','now.cta':'Get in touch','now.s1':'students in my tutoring and TA sessions','now.s2':'projects in this portfolio','now.s3':'automated tests in the process scheduler','now.s4':'verified credentials on Credly','proj.contrib':'My contribution:','proj.work':'作品',
 'skills.t':'Skills',
 'goals.t':'Goals & milestones','goals.intro':'In Japan, when you set a goal you paint one eye of a Daruma doll; when you achieve it, you paint the other. This is how I keep track of mine.','goals.prev':'Previous','goals.next':'Next','goals.track':'Goals and milestones gallery','goals.pos':'Gallery position','goals.go':'Go to',
@@ -520,7 +503,7 @@ const CERTS=[
    status: pending | in-progress | completed · fechas: YYYY-MM-DD o YYYY-MM (o null)
    color: red | blue | gold | green | purple | black · eyeStyle: ink | gold | vermilion · kanji: carácter del vientre */
 const GOALS=[
-{id:'practica-profesional',kanji:'志',category:{es:'Profesional',en:'Career'},name:{es:'Prepararme para postular a una práctica profesional',en:'Get ready to apply for an internship'},status:'in-progress',description:{es:'Fortalecer mi experiencia y mi portafolio.',en:'Strengthen my experience and portfolio.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'red',eyeStyle:'ink'},
+{id:'practica-profesional',kanji:'志',category:{es:'Profesional',en:'Career'},name:{es:'Encontrar práctica industrial',en:'Find an industrial internship'},status:'completed',description:{es:'Conseguir mi práctica industrial.',en:'Secure my industrial internship.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'red',eyeStyle:'ink'},
 {id:'ingenieria-civil-informatica',kanji:'学',category:{es:'Académico',en:'Academic'},name:{es:'Terminar Ingeniería Civil Informática',en:'Graduate in Computer Engineering'},status:'in-progress',description:{es:'Completar satisfactoriamente mi formación universitaria.',en:'Successfully complete my university degree.'},startDate:'2024',targetDate:null,completionDate:null,notes:null,color:'blue',eyeStyle:'ink'},
 {id:'atlas',kanji:'創',category:{es:'Emprendimiento',en:'Entrepreneurship'},name:{es:'Seguir desarrollando ATLAS',en:'Keep building ATLAS'},status:'in-progress',description:{es:'Seguir desarrollando mi emprendimiento junto a mi equipo.',en:'Keep building my startup together with my team.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'green',eyeStyle:'ink'},
 {id:'ccna',kanji:'網',category:{es:'Certificación',en:'Certification'},name:{es:'Completar Cisco CCNA 1 y 2',en:'Complete Cisco CCNA 1 & 2'},status:'completed',description:{es:'Formación en redes de Cisco Networking Academy.',en:'Networking training from Cisco Networking Academy.'},startDate:null,targetDate:null,completionDate:null,notes:null,color:'gold',eyeStyle:'ink'},
@@ -570,16 +553,6 @@ $('#shotlist').addEventListener('click',e=>{
   dlg.innerHTML='<button class="x" type="button" aria-label="'+t('close')+'">✕</button><figure style="margin:0"><img src="assets/shots/'+s.img+'" alt="'+esc(L(s.t))+'"><figcaption><h3 id="dlg-title">'+esc(L(s.t))+'</h3><p>'+esc(L(x.n))+' — '+esc(L(s.d))+'</p></figcaption></figure>';
   dlg.showModal();
 });
-function renderNow(){
-  $('#nowp').textContent=L(NOW.p);
-  $('#nowl').innerHTML=NOW.l.map(x=>'<li>'+esc(L(x))+'</li>').join('');
-  const st=[[100,'+','now.s1'],[D.length,'','now.s2'],[82,'','now.s3'],[CERTS.filter(c=>c.u).length,'','now.s4']];
-  $('#stats').innerHTML=st.map(x=>'<li><b data-n="'+x[0]+'" data-s="'+x[1]+'">'+(statsDone||reduce?x[0]+x[1]:'0'+x[1])+'</b><span>'+t(x[2])+'</span></li>').join('');
-}
-let statsDone=false;
-new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();statsDone=true;if(reduce)return;
-  const t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/1200),e=1-Math.pow(1-k,3);
-    $$('#stats b').forEach(b=>b.textContent=Math.round(+b.dataset.n*e)+b.dataset.s);if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.4}).observe($('#stats'));
 function renderSkills(){
   $('#grps').innerHTML=Object.keys(SK).map(k=>'<div class="grp'+rvc()+'"><h3>'+esc(term(k))+'</h3>'+tg(SK[k],'l')+'</div>').join('');
 }
@@ -764,7 +737,7 @@ function applyLang(){
   $$('[data-cv]').forEach(a=>{a.href='cv/CV_Benjamin_Gonzalez_'+lang.toUpperCase()+'.pdf';a.dataset.goatcounterClick='descarga-cv-'+lang});
   const lb=$('#lang');lb.textContent=t('lang.btn');lb.setAttribute('aria-label',t('lang.al'));
   menu.textContent=t(nav.classList.contains('open')?'nav.close':'nav.menu');
-  renderShots();renderNow();renderSkills();renderExp();renderGoals();renderRing();
+  renderShots();renderSkills();renderExp();renderGoals();renderRing();
   if(dlg.open)dlg.close();if(goalDialog.open)goalDialog.close();
 }
 $('#lang').addEventListener('click',()=>{lang=lang==='es'?'en':'es';store.set('lang',lang);applyLang()});
